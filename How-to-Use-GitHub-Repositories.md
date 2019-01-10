@@ -39,3 +39,17 @@ Branching is a core concept of Git repositories, and GitHub is utterly dependent
 1. When editing, uploading, or deleting files from your branch, GitHub will give you two options, normally, at the bottom of your screen: Commit directly to branch, and Create a new branch & pull request.
 
 When creating a pull request, you have the option to select different teams you may want to review your changes, choose assignees if combining work with someone else, label your changes (**Do This**), and select what projects/milestones your changes contribute to.
+
+**Important:** When you create a pull request and it is not ready to merge with `master`, please insert **(WIP)** into the title of the pull request. This will have GitHub mark it as unready for merge.
+
+### **Now What?**
+
+Now, you have a environment in which you can commit without modifying `master` just yet, and a transparent work history of all of your commits of that particular branch. Others can give feedback or even test your work from a pull request/branch! _Comments on pull requests allow emojis, pre-formatted text, and embedded images._
+
+### **Deploying Your Branch**
+
+With GitHub, you can deploy from a branch for final testing before merging to `master`. Once the branch passes whatever review you deem necessary, you can deploy the changes and verify them in production. If issues are caused, you can roll them back by deploying the pre-existing `master` into production.
+
+### **Merging Your Branch**
+
+Once your code is verified and reviewed, you're ready to merge into `master`. Once merged, pull requests preserve a record of all historical changes to the code.
