@@ -26,4 +26,4 @@ Utilizing GitHub issues through their projects function will allow us a develope
 
 -Submit your issue!
 
-![Submit](https://imgur.com/99p0oAW)
+![Submit](https://imgur.com/gallery/nC4oK6X)
