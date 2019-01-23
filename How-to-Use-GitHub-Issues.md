@@ -20,7 +20,7 @@ Utilizing GitHub issues through their projects function will allow us a develope
 
 ![Labeling](https://imgur.com/FL2D3Gm)
 
--With the issue labeled, please select the respective project for your bug or suggestion. **BUGS** will go to the **BUG CRUSADE** project, while **SUGGESTIONS** will go to the **SUGGESTION BOARD** project.
+-With the issue labeled, please select the respective project for your bug or suggestion. **BUGS** will go to the **RE-ORIGINATION CRUSADE** project, while **SUGGESTIONS** will go to the **SUGGESTION BOARD** project.
 
 ![Project Boards](https://imgur.com/l0euGRp)
 
