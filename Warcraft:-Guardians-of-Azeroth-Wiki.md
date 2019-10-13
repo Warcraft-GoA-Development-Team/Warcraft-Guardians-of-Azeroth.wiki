@@ -1,5 +1,1 @@
-# **Welcome to the Warcraft: Guardians of Azeroth wiki!**
-[[How to GitHub]](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/How-to-Use-GitHub-Repositories)
-## **Patch Notes:**
-### [Patch 1.2.0: Whispers of Change](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Patch-1.2.0)
-## **Features**
+For more details on gameplay mechanics and content, please visit our [Crusader Kings 2 Wiki Page](https://ck2.paradoxwikis.com/Warcraft:_Guardians_of_Azeroth)!
