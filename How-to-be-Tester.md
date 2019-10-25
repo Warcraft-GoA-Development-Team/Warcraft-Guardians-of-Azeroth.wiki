@@ -34,16 +34,4 @@ It will move you to the page called _**Files changed**_. In addition to _**Add r
 
 So, what we see here? First of all, the comment section and the 3 types of the review: _**Comment**_, _**Request changes**_ and _**Approve**_. Leave _**Approve**_ comment only if you think everything is balanced and unbuggy. Otherwise, leave either _**Comment**_ (if it's a general feedback) or _**Request changes**_ (if it's a bug or really unbalanced).
 
-It's super recommended to use images during comment writing. Github supports copypaste of images: _**Print Screen**_ the game and _**Ctrl+V**_ inside your comment.
-
-We recommend to hide your images inside **_Spoilers_**:
-```
-<details>
-<summary>Click to expand</summary>
-
-Text to hide
-
-</details>
-```
-
 ![](https://i.ibb.co/1mbDVYx/image.png)
