@@ -1,6 +1,27 @@
-Hello! Here we're going to explain how to test and review upcoming features, bugfixes etc.
+Hello! Here we're going to explain how to test and review upcoming features, bugfixes etc. Don't forget testers not only find bugs, but also give feedback. Feel free to share everything with us!
 ## Cloning Repository to your Desktop
-First, you need to make sure you have the early version of the mod on your Desktop. You can learn how you can get it in [This Manual](https://www.moddb.com/mods/warcraft-kings-of-azeroth/features/how-to-get-early-version). Remember how to switch branches and view PRs (Pull Requests), it's very important to know for tester.
-## Testing Branch
-So, you have a GitHub account, the early version and you're ready for testing! Most likely, someone already requisted your review. You can check it here...
-![](https://imgur.com/I0HJgzv)
+First, you need to make sure you have the early version of the mod on your desktop. You can learn how you can get it in [This Manual](https://www.moddb.com/mods/warcraft-kings-of-azeroth/features/how-to-get-early-version). Remember how to switch branches and view PRs (Pull Requests), it's very important to know for tester.
+## Preparing for Testing
+So, you have a GitHub account, the early version and you're ready for testing! Most likely, someone already requisted your review. If it's not, ask developers where they need your review. You can check review requests in **_Pull requests > Review requests_**.
+
+![](https://i.ibb.co/ys3Q7yk/image.png)
+![](https://i.ibb.co/tCJ0bgT/image.png)
+___
+Here you can see Pull Requests where your review is needed. Clicking on them will open a PR (Pull Request). Do it!
+
+![](https://i.ibb.co/FqNS3qT/image.png)
+___
+The first comment (see screenshot below) is the most important part for you. It must explain all the changes and how to quickly test them. Respect your time! If the first comment isn't clear, write a comment in the PR asking for clarifications. Comment writing is available at the bottom of the PR page.
+
+After the changes are clear to you. It's time to switch your branch to the branch of the PR. The branch name (see screenshot below) is mentioned right after the name of the PR itself.
+
+![](https://i.ibb.co/2WQXZfZ/image.png)
+___
+Let's open Github Desktop and switch to this branch by selecting it in the list. Do not forget to **_Fetch_** and **_Pull_** the branch before testing by clicking on **_Fetch_** or **_Pull_** button. **_Fetch_** means check for updates, **_Pull_** means download updates. It's extremly importrant to keep your local branch updated.
+
+![](https://i.ibb.co/4Fg2s4v/image.png)
+
+___
+The preperations are finished. It's time to start the game and run the early version.
+
+## Writing Review
