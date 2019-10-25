@@ -1,6 +1,6 @@
 Hello! Here we are going to explain how to test and review upcoming features, bugfixes and etc. Don't forget that testers do not only find bugs, but also give feedback. Feel free to share everything with us!
 # Cloning a Repository to your Desktop
-First, you need to make sure you have the early version of the mod on your desktop. You can learn how you can get it in [This Manual](https://www.moddb.com/mods/warcraft-kings-of-azeroth/features/how-to-get-early-version). Remember how to switch branches and view PRs (Pull Requests), it's very important to know for tester.
+First, you need to make sure you have the current version of the mod on your desktop. You can learn how you can get it in [This Manual](https://www.moddb.com/mods/warcraft-kings-of-azeroth/features/how-to-get-early-version). Remember how to switch branches and view PRs (Pull Requests), it's very important for Keepers to know this.
 # Preparing for Testing
 So, you have a GitHub account, the early version and you're ready for testing! Most likely, someone already requisted your review. If it's not, ask developers where they need your review. You can check review requests in **_Pull requests > Review requests_**.
 
