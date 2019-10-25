@@ -21,7 +21,7 @@ Let's open Github Desktop and switch to this branch by selecting it in the list.
 
 ![](https://i.ibb.co/4Fg2s4v/image.png)
 
-The preperations are finished. It's time to start the game and run the early version.
+The preparation is finished. It's time to start the game and run the early version.
 
 # Writing Review
 After testing, it's time to write your feedback and mention found bugs.
