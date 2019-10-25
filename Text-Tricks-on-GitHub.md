@@ -1,9 +1,9 @@
 Here we will describe the tricks that you may need when writing changelogs or comments on GitHub.
 
-## Ctrl+V Images
+# Ctrl+V Images
 Github supports the copypasting of images: _**Print Screen**_ the game and _**Ctrl+V**_ inside your comment or changelog.
 
-## Spoilers
+# Spoilers
 We recommend to hide your images inside **_Spoilers_**:
 ```
 <details>
@@ -14,7 +14,7 @@ Text to hide
 </details>
 ```
 
-## Save Reply
+# Save Reply
 You can save lines of text in **_Replies_** by clicking _**Create a new saved reply...**_ We recommend to save _**Spoiler**_ we mentioned above as your first reply. Click on the name of the saved reply to use it.
 
 ![](https://i.ibb.co/41tmsSt/image.png)
