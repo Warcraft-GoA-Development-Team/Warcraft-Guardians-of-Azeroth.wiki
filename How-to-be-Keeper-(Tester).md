@@ -11,7 +11,7 @@ Here you can see Pull Requests where your review is needed. Clicking on them wil
 
 ![](https://i.ibb.co/FqNS3qT/image.png)
 
-The first comment (see screenshot below) is the most important part for you. It must explain all the changes and how to quickly test them. Respect your time! If the first comment isn't clear, write a comment in the PR asking for clarifications. Comment writing is available at the bottom of the PR page.
+The first comment (See the screenshot below) is the most important thing for you. It explains all the changes and how to quickly test them. Respect your time! If the first comment isn't clear, write a comment on the PR asking for clarifications. Comment writing is aviable at the bottom of the PR page.
 
 After the changes are clear to you. It's time to switch your branch to the branch of the PR. The branch name (see screenshot below) is mentioned right after the name of the PR itself.
 
