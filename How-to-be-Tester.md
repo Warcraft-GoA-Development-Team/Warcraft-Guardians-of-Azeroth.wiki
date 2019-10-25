@@ -1,7 +1,7 @@
 Hello! Here we're going to explain how to test and review upcoming features, bugfixes etc. Don't forget testers not only find bugs, but also give feedback. Feel free to share everything with us!
-## Cloning Repository to your Desktop
+# Cloning Repository to your Desktop
 First, you need to make sure you have the early version of the mod on your desktop. You can learn how you can get it in [This Manual](https://www.moddb.com/mods/warcraft-kings-of-azeroth/features/how-to-get-early-version). Remember how to switch branches and view PRs (Pull Requests), it's very important to know for tester.
-## Preparing for Testing
+# Preparing for Testing
 So, you have a GitHub account, the early version and you're ready for testing! Most likely, someone already requisted your review. If it's not, ask developers where they need your review. You can check review requests in **_Pull requests > Review requests_**.
 
 ![](https://i.ibb.co/ys3Q7yk/image.png)
@@ -23,7 +23,7 @@ Let's open Github Desktop and switch to this branch by selecting it in the list.
 
 The preperations are finished. It's time to start the game and run the early version.
 
-## Writing Review
+# Writing Review
 After testing, it's time to write your feedback and mention found bugs.
 
 Let's open the page of the PR we're testing and notice a button called _**Add review**_.
@@ -34,4 +34,13 @@ It will move you to the page called _**Files changed**_. In addition to _**Add r
 
 So, what we see here? First of all, the comment section and the 3 types of the review: _**Comment**_, _**Request changes**_ and _**Approve**_. Leave _**Approve**_ comment only if you think everything is balanced and unbuggy. Otherwise, leave either _**Comment**_ (if it's a general feedback) or _**Request changes**_ (if it's a bug or really unbalanced).
 
+**We strongly recommend** you to check [These Text Tricks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Text-Tricks-on-GitHub). They will make communication with the developers easy and beautiful.
+
 ![](https://i.ibb.co/1mbDVYx/image.png)
+
+If you're experienced in modding, you can even check files themselves. They're visible on _**Files changed**_ page. By clicking on _**+**_ and dragging it down (if you want to select a few lines), you can mention a few lines of code in your review.
+
+![](https://i.ibb.co/54rVFqr/image.png)
+
+# End Words
+That's all! If something isn't clear DM Zumbak! Good luck with testing!
