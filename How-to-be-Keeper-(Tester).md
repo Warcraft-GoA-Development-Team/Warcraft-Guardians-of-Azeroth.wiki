@@ -17,7 +17,7 @@ After the changes are clear to you. It's time to switch your branch to the branc
 
 ![](https://i.ibb.co/2WQXZfZ/image.png)
 
-Let's open Github Desktop and switch to this branch by selecting it in the list. Do not forget to **_Fetch_** and **_Pull_** the branch before testing by clicking on **_Fetch_** or **_Pull_** button. **_Fetch_** means check for updates, **_Pull_** means download updates. It's extremly importrant to keep your local branch updated.
+Let's open Github Desktop and switch to a branch by selecting it in the list. Do not forget to **_Fetch_** and **_Pull_** the branch before testing by clicking on the **_Fetch_** or **_Pull_** button. **_Fetch_** means that Github checks for updates while **_Pull_** means download said update. It's extremly important to keep your local branch updated.
 
 ![](https://i.ibb.co/4Fg2s4v/image.png)
 
