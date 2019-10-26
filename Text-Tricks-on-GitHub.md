@@ -13,6 +13,15 @@ Text to hide
 
 </details>
 ```
+**Important!** Images don't work in spoilers if there's no empty line above the image.
+Example:
+```
+<details>
+<summary>Click to expand</summary>
+
+![](https://i.ibb.co/41tmsSt/image.png)
+</details>
+```
 
 # Save Reply
 You can save lines of text in **_Replies_** by clicking _**Create a new saved reply...**_ We recommend to save _**Spoiler**_ we mentioned above as your first reply. Click on the name of the saved reply to use it.
