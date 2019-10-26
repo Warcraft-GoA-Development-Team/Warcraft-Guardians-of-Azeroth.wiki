@@ -1,23 +1,23 @@
-Hello! Here we are going to explain how to test and review upcoming features, bugfixes and etc. Don't forget that testers do not only find bugs, but also give feedback. Feel free to share everything with us!
-# Cloning a Repository to your Desktop
-First, you need to make sure you have the current version of the mod on your desktop. You can learn how you can get it in [This Manual](https://www.moddb.com/mods/warcraft-kings-of-azeroth/features/how-to-get-early-version). Remember how to switch branches and view PRs (Pull Requests), it's very important for Keepers to know this.
+Hello! This article will attempt to explain how one can test and review upcoming features, bug fixes, etc. Don't forget that Keepers do not only find bugs, but they also give feedback. Feel free to share everything with us!
+# Cloning the Repository to your Computer
+First, you need to make sure you have the GitHub current version of the mod on your computer. You can learn how you can get it in [This Manual](https://www.moddb.com/mods/warcraft-kings-of-azeroth/features/how-to-get-early-version). Remember the details on how to switch branches and view pull requests (PRs), it's very important for Keepers to know how to use these functions.
 # Preparing for Testing
-So, you have a GitHub account, the early version and you're ready for testing! Most likely, someone already requested your review. If it's not, ask developers where they need your review. You can check review requests in **_Pull requests > Review requests_**.
+So, you have a GitHub account, the early version, and you're ready for testing! Most likely, someone has already requested your review. If it's not requested, ask developers where they need your review. You can check review requests in **_Pull requests > Review requests_**.
 
 ![](https://i.ibb.co/ys3Q7yk/image.png)
 ![](https://i.ibb.co/tCJ0bgT/image.png)
 
-Here you can see Pull Requests where your review is needed. Clicking on them will open a PR (Pull Request). Do it!
+Here you can see Pull Requests where your review is needed. Clicking on them will open a PR. Do it now!
 
 ![](https://i.ibb.co/FqNS3qT/image.png)
 
 The first comment (see the screenshot below) is the most important part. It explains all the changes and how to quickly test them. Respect your time! If the first comment isn't clear, write a comment on the PR asking for clarifications. Comment writing is available at the bottom of the PR page.
 
-After the changes are clear to you - it's time to switch your branch to the branch of the PR. The branch name (see screenshot below) is mentioned right after the name of the PR itself.
+After the changes are clear to you - it's time to switch your current branch to the branch of the PR. The branch name (see screenshot below) is mentioned right after the name of the PR itself.
 
 ![](https://i.ibb.co/2WQXZfZ/image.png)
 
-Let's open Github Desktop and switch to a branch by selecting one in the list. Do not forget to **_Fetch_** and **_Pull_** the branch before testing by clicking on the **_Fetch_** or **_Pull_** button. **_Fetch_** means that Github checks for updates while **_Pull_** will download said update. It's extremely important to keep your local branch updated.
+Let's open Github Desktop and switch to a branch by selecting one in the list. Do not forget to **_Fetch_** and **_Pull_** the branch before testing by clicking on the **_Fetch_** or **_Pull_** button. **_Fetch_** means that Github checks for updates while **_Pull_** will download said update. It's extremely important to keep your local branch updated, otherwise you will be working with outdated content.
 
 ![](https://i.ibb.co/4Fg2s4v/image.png)
 
@@ -32,7 +32,7 @@ Let's open the page of the PR we're testing and notice a button called _**Add re
 
 It will move you to the page called _**Files changed**_. In addition to the _**Add review**_ button, you can get here by clicking on _**Files changed**_ on the main page of the PR.
 
-So, what do we see here? First of all, the comment section and the 3 types of reviews: _**Comment**_, _**Request changes**_ and _**Approve**_. Use _**Approve**_ comment only if you think everything is balanced and unbuggy. Otherwise, leave either _**Comment**_ (if it's a general feedback) or _**Request changes**_ (if it's buggy or really unbalanced).
+So, what do we see here? First of all, there is the comment section and the 3 types of reviews: _**Comment**_, _**Request changes**_ and _**Approve**_. Use _**Approve**_ comment only if you think everything is balanced and bug-free. Otherwise, leave either _**Comment**_ (if it's a general feedback) or _**Request changes**_ (if it's buggy or really unbalanced).
 
 **We strongly recommend** you to check [These Text Tricks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Text-Tricks-on-GitHub). They will make communication with the developers easy and beautiful.
 
