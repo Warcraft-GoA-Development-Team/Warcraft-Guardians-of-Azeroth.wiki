@@ -14,7 +14,7 @@ Text to hide
 </details>
 ```
 **Important!** Images don't work in spoilers if there's no empty line above the image.
-Example:
+Example of a working image:
 ```
 <details>
 <summary>Click to expand</summary>
