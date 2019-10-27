@@ -1,7 +1,8 @@
 Hello! This article will attempt to explain how one can test and review upcoming features, bug fixes, etc. Don't forget that Keepers do not only find bugs, but they also give feedback. Feel free to share everything with us!
 # Cloning the Repository to your Computer
 First, you need to make sure you have the GitHub current version of the mod on your computer. You can learn how you can get it in [This Manual](https://www.moddb.com/mods/warcraft-kings-of-azeroth/features/how-to-get-early-version). Remember the details on how to switch branches and view pull requests (PRs), it's very important for Keepers to know how to use these functions.
-# Preparing for Testing
+
+# Finding Requested Reviews
 So, you have a GitHub account, the early version, and you're ready for testing! Most likely, someone has already requested your review. If it's not requested, ask developers where they need your review. You can check review requests in **_Pull requests > Review requests_**.
 
 ![](https://i.ibb.co/ys3Q7yk/image.png)
@@ -11,6 +12,7 @@ Here you can see Pull Requests where your review is needed. Clicking on them wil
 
 ![](https://i.ibb.co/FqNS3qT/image.png)
 
+# Preparing for Testing
 The first comment (see the screenshot below) is the most important part. It explains all the changes and how to quickly test them. Respect your time! If the first comment isn't clear, write a comment on the PR asking for clarifications. Comment writing is available at the bottom of the PR page.
 
 After the changes are clear to you - it's time to switch your current branch to the branch of the PR. The branch name (see screenshot below) is mentioned right after the name of the PR itself.
