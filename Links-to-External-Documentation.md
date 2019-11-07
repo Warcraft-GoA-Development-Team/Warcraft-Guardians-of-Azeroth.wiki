@@ -4,3 +4,6 @@ Contains balance of buildings, retinues, mercenaries. Of everything that gives a
 
 ## [Mystery Codex of Norgannon](https://docs.google.com/spreadsheets/d/1xDjRHfG-ovKVcEQVfv02BsK3j0dgwS2rfH7KJ4GirA0/edit?usp=sharing)
 Contains balance of traits, artifacts. Of everything that affects character modifiers like Attributes, Prestige, Piety etc.
+
+## [Wonderful Codex of Archaedas](https://docs.google.com/spreadsheets/d/1YhRWviK9Xe4-Qoda3W0Ikr6S1rp_YNjJYhEp8fkkHik/edit?usp=sharing)
+Contains balance of wonders, buildable and historical, and their respective upgrades. Contains an isolated legend of modifier balance values unique to wonders and their upgrades.
