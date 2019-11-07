@@ -19,7 +19,9 @@ After the changes are clear to you - it's time to switch your current branch to 
 
 ![](https://i.ibb.co/2WQXZfZ/image.png)
 
-Let's open Github Desktop and switch to a branch by selecting one in the list. Do not forget to **_Fetch_** and **_Pull_** the branch before testing by clicking on the **_Fetch_** or **_Pull_** button. **_Fetch_** means that Github checks for updates while **_Pull_** will download said update. It's extremely important to keep your local branch updated, otherwise you will be working with outdated content.
+Let's open Github Desktop and switch to a branch by selecting one in the list.
+
+Do not forget to **_Fetch_** and **_Pull_** the branch before testing by clicking on the **_Fetch origin_** or **_Pull origin_** button. If after clicking on the **_Fetch origin_** button, you see **_Pull origin_**, it means your branch needs updating. Do it by clicking on this **_Pull origin_** button. It's extremely important to keep your local branch updated, otherwise you will be working with outdated content. Do **_Fetch_** everytime you switch the branch!
 
 ![](https://i.ibb.co/4Fg2s4v/image.png)
 
