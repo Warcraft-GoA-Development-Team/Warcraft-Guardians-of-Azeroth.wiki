@@ -17,7 +17,7 @@ Well, it's an indispensable command for testing. It's well described in the [Con
 
 # Auto-filling the rest of console command
 
-If you enter only the first symbols of console commands and press `tab`, game will auto-fill the rest of command for you.
+If you enter only the first characters of a console command and press `tab`, the game will fill in the rest of command for you.
 
 For example, type `ch` and press `tab`
 
@@ -28,7 +28,7 @@ For example, type `ch` and press `tab`
 
 </details>
 
-Game will print available commands that starts with `ch` and will transform command in console to the closest instance that can be used in all printed commands.
+The game will print available commands that starts with `ch` and will transform the command in the console to the closest instance that can be used from all printed commands.
 
 <details>
 <summary>Click to expand</summary>
