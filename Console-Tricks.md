@@ -19,11 +19,38 @@ Well, it's an indispensable command for testing. It's well described in the [Con
 
 If you enter only the first symbols of console commands and press `tab`, game will auto-fill the rest of command for you.
 
-For example, type `ch` 
+For example, type `ch` and press `tab`
+
+<details>
+<summary>Click to expand</summary>
+
 ![](https://cdn.discordapp.com/attachments/406500578231975937/643136645280956447/unknown.png)
+
+</details>
+
+Game will print available commands that starts with `ch` and will transform command in console to the closest instance that can be used in all printed commands.
+
+<details>
+<summary>Click to expand</summary>
 
 ![](https://cdn.discordapp.com/attachments/406500578231975937/643136812642074654/unknown.png)
 
+</details>
+
+Then, you can add `i` to result and press `tab` again.
+
+<details>
+<summary>Click to expand</summary>
+
 ![](https://cdn.discordapp.com/attachments/406500578231975937/643136963452600341/unknown.png)
 
+</details>
+
+Game will transform command in console to the closest instance, again.
+
+<details>
+<summary>Click to expand</summary>
+
 ![](https://cdn.discordapp.com/attachments/406500578231975937/643137012618231849/unknown.png)
+
+</details>
