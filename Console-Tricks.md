@@ -1,7 +1,7 @@
 Hello! The full list of [Console Commands is found here](https://ck2.paradoxwikis.com/Console_commands). In this article, we will talk about a couple of tricks that can help you.
 
 # charinfo
-The most useful command. It shows information necessary for other commands (for example, `Character ID`). But not many people know that you can see tags of almost everything with its help, such as religions. These tags are used in different commands. The tags of the religions are used in the `religion` command.
+The most useful command. It shows information necessary for other commands (for example, `Character ID`). But not many people know that you can see _**Tags**_ of almost everything with its help, such as religions. These tags are used in different commands. The tags of the religions are used in the `religion` command.
 
 <details>
 <summary>Click to expand</summary>
@@ -12,14 +12,23 @@ The most useful command. It shows information necessary for other commands (for 
 
 So, a command `religion orcish_fel` will make Fel-Corrupted my religion.
 
+Also `charinfo` allows to see _**Event Flags**_ and _**Event Variables**_. It may be important in some PRs.
+
+<details>
+<summary>Click to expand</summary>
+
+![](https://i.ibb.co/jJw325Y/image.png)
+
+</details>
+
 # observe
 Well, it's an indispensable command for testing. It's well described in the [Console Commands](https://ck2.paradoxwikis.com/Console_commands). It allows to play even unplayable characters like courtiers, theocrats and see their possible decisions.
 
 # Auto-filling the rest of console command
 
-If you enter only the first characters of a console command and press `tab`, the game will fill in the rest of command for you.
+If you enter only the first characters of a console command and press _**Tab**_, the game will fill in the rest of command for you.
 
-For example, type `ch` and press `tab`
+For example, type `ch` and press _**Tab**_
 
 <details>
 <summary>Click to expand</summary>
@@ -37,7 +46,7 @@ The game will print available commands that starts with `ch` and will transform 
 
 </details>
 
-Then, you can add `i` to result and press `tab` again.
+Then, you can add `i` to result and press _**Tab**_ again.
 
 <details>
 <summary>Click to expand</summary>
