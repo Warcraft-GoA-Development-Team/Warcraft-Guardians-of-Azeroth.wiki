@@ -1,7 +1,7 @@
-Hello! The full list of [Console Commands is here](https://ck2.paradoxwikis.com/Console_commands). In this article we will talk about a couple of tricks that can help you.
+Hello! The full list of [Console Commands is found here](https://ck2.paradoxwikis.com/Console_commands). In this article, we will talk about a couple of tricks that can help you.
 
 # charinfo
-The most useful command. It shows the information necessary for other commands (for example, `Character ID`). But not many people know that you can see tags of almost everything with its help... for example, religions. These tags are used in different commands. The tags of the religions are used in the `religion` command.
+The most useful command. It shows information necessary for other commands (for example, `Character ID`). But not many people know that you can see tags of almost everything with its help, such as religions. These tags are used in different commands. The tags of the religions are used in the `religion` command.
 
 <details>
 <summary>Click to expand</summary>
