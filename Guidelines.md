@@ -6,6 +6,16 @@ Hello! Here you will find tips or not very strict rules that we follow to make o
 1. When you create some new script like an event, decision etc., **TRY TO** leave a comment so other developers can know context.
 2. **TRY TO** to use `weight_multiplier` instead of `mean_time_to_happen`. This makes the game less laggy.
 3. **TRY TO** add as much [Event Pre-triggers](https://ck2.paradoxwikis.com/Event_modding#Pre-triggers) and [Decision Pre-triggers](https://ck2.paradoxwikis.com/Decision_modding#Pre-triggers) as possible. This makes the game less laggy.
+4. If you change vanilla lines, _**TRY TO**_ write comment `# Warcraft` before these lines and highlight it by making gaps (empty lines) before and after the mod lines. Example:
+```
+prisoner = no
+
+# Warcraft
+culture = gurubashi
+trait = creature_troll
+
+trait = greedy
+```
 
 # Character Guidelines:
 1. **TRY NOT TO** make character attributes higher than 25 (35 maximum). Having a higher value than this breaks certain vanilla events and balance.
