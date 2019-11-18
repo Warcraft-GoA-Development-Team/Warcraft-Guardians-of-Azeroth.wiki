@@ -2,6 +2,9 @@ Hello! Here you will find tips or not very strict rules that we follow to make o
 # General Guidelines:
 1. If you want to commit changes that **aren't yours**, **completely generated**, or **are moved from one place to another**, please **TRY TO** write in "_**(GDC)**_" at the end of your commit message.
 
+# Scripting Guidelines:
+1. When you create something new, **TRY TO** leave a comment so other developers can know context.
+
 # Character Guidelines:
 1. **TRY NOT TO** make character attributes higher than 25 (35 maximum). Having a higher value than this breaks certain vanilla events and balance.
 
