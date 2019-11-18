@@ -9,6 +9,3 @@ Hello! Here you will find a list of rules that we follow in order not to break a
 
 # Flag Rules:
 1. Make sure that your flag/CoA emblem **DOES NOT** go beyond these borders: `Warcraft-Guardians-of-Azeroth\artist_resources\flags`.
-
-# Localization Rules:
-1. **ALWAYS** add new localization at the end of the file.
