@@ -9,3 +9,6 @@ Hello! Here you will find a list of rules that we follow in order not to break a
 
 # Flag Rules:
 1. Make sure that your flag/CoA emblem **DOES NOT** go beyond these borders: `Warcraft-Guardians-of-Azeroth\artist_resources\flags`.
+
+# Localization Rules:
+1. **DO NOT** open `.csv` files in any program except [_**OpenOffice Calc**_](https://www.openoffice.org/download/index.html) using [These Settings](https://ck2.paradoxwikis.com/Localisation#OpenOffice_Calc.2FLibreOffice_Calc). If you open Russian localization files, use `Cyrillic (Windows-1251)` instead of `Western Europe (Windows-1252/WinLatin 1)`.
