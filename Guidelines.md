@@ -12,3 +12,6 @@ Hello! Here you will find tips or not very strict rules that we follow to make o
 
 # Province Guidelines:
 1. **TRY NOT TO** change province attributes without changing `Warcraft-Guardians-of-Azeroth\map\provinceDef.xls`. This is because the next map generation will clear all of your changes. For more information, [Visit This Link]( https://forum.paradoxplaza.com/forum/index.php?threads/tutorial-tool-how-to-fill-a-custom-map.697082/). **DO NOT** open this `provinceDef.xls` in any program except _**Microsoft Excel 2010 or 2013 or 2016**_.
+
+# Localization Rules:
+1. **TRY TO** add new localization at the end of the file.
