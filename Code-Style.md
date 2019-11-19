@@ -4,11 +4,23 @@ Hello! In this article you will find the code style that we use in events, decis
 There should be gaps (empty lines) between the numbered groups written below. In essence, all conditions in the same number group will occur together in one code block.
 
 ## [Conditions](https://ck2.paradoxwikis.com/Conditions)
-1. `has_dlc`, `is_untouchable_trigger`, `can_rule_peacefully_trigger`
-2. `ai`, `is_playable`, `is_adult`, `is_incapable`, `prisoner`, `is_inaccessible_trigger`
-3. `is_ruler`, `is_landed`, `independent`, `is_tributary`, `mercenary`, `holy_order`, `controls_religion`, `is_offmap_governor`, `government`, `tier`, `war`, `in_revolt`
-4. `character`, `is_within_diplo_range`, `same_realm`
+1. `has_dlc`, `is_untouchable_trigger`, `can_rule_peacefully_trigger`.
+2. `ai`, `is_playable`, `is_adult`, `is_incapable`, `prisoner`, `is_inaccessible_trigger`.
+3. `is_ruler`, `is_landed`, `independent`, `is_tributary`, `mercenary`, `holy_order`, `controls_religion`, `is_offmap_governor`, `government`, `tier`, `war`, `in_revolt`.
+4. `character`, `is_within_diplo_range`, `same_realm`.
 5. Flags/traits/modifiers working as cooldowns, attempt limits and other blockers.
 6. Being type (`being_` traits) , race (`creature_` traits), class (`class_` traits), mana triggers (`has_5_mana_trigger`, `has_4_mana_trigger` etc.), religion, culture, other traits.
 7. Wealth, piety, prestige, society currency, offmap currency and user variables.
-8. Other conditions
+8. Other conditions.
+
+## [Commands](https://ck2.paradoxwikis.com/Commands)
+1. `show_scope_change`, `save_event_target_as`.
+2. Flags/traits/modifiers working as cooldowns, attempt limits and other blockers.
+3. Being type (`being_` traits) , race (`creature_` traits), class (`class_` traits), mana triggers (`has_5_mana_trigger`, `has_4_mana_trigger` etc.), religion, culture, other traits.
+4. Wealth, piety, prestige, society currency, offmap currency and user variables.
+5. Other effects.
+6. Event firing (character_event etc.).
+7. `death`
+
+## [Modifiers](https://ck2.paradoxwikis.com/Modifiers)
+Utilize the order given in [This Article](https://ck2.paradoxwikis.com/Modifiers) making a gap between the modifiers similar to how they are sectioned off. For example, there should be a gap between **"Character Attribute Modifiers"** and **"Realm Modifiers"**.
