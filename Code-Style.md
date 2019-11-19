@@ -27,7 +27,7 @@ any_courtier = {
 3. `is_ruler`, `is_landed`, `independent`, `is_tributary`, `mercenary`, `holy_order`, `controls_religion`, `is_offmap_governor`, `government`, `tier`, `war`, `in_revolt`.
 4. `character`, `is_within_diplo_range`, `same_realm`.
 5. Flags/traits/modifiers working as cooldowns, attempt limits and other blockers.
-6. Being type (`being_` traits) , race (`creature_` traits), class (`class_` traits), mana triggers (`has_5_mana_trigger`, `has_4_mana_trigger` etc.), religion, culture, other traits.
+6. Being type (`being_` traits) , race (`creature_` traits), class (`class_` traits), mana triggers (`has_<5-1>_mana_trigger`), religion, culture, other traits.
 7. Wealth, piety, prestige, society currency, offmap currency and user variables.
 8. Other conditions.
 
@@ -66,11 +66,35 @@ any_courtier = {
 ## [Commands](https://ck2.paradoxwikis.com/Commands)
 1. `show_scope_change`, `save_event_target_as`.
 2. Flags/traits/modifiers working as cooldowns, attempt limits and other blockers.
-3. Being type (`being_` traits) , race (`creature_` traits), class (`class_` traits), mana triggers (`has_5_mana_trigger`, `has_4_mana_trigger` etc.), religion, culture, other traits.
+3. Being type (`being_` traits) , race (`creature_` traits), class (`class_` traits), mana effects (`remove_<5-1>_mana_effect`, `add_<5-1>_mana_effect`), religion, culture, other traits.
 4. Wealth, piety, prestige, society currency, offmap currency and user variables.
 5. Other effects.
 6. Event firing (character_event etc.).
 7. `death`
+
+<details>
+<summary>Example</summary>
+
+```
+save_event_target_as = target_test
+
+add_trait = class_warlock_6
+remove_3_mana_effect = yes
+culture = gilnean
+
+death = { death_reason = death_execution killer = ROOT }
+
+random_courtier = {
+	show_scope_change = yes
+	
+	set_character_flag = placeholder_ongoing_flag
+	
+	wealth = 1500
+
+	character_event = { id = TEST.10 }
+}
+```
+</details>
 
 ## [Modifiers](https://ck2.paradoxwikis.com/Modifiers)
 Utilize the order given in [This Article](https://ck2.paradoxwikis.com/Modifiers) making a gap between the modifiers similar to how they are sectioned off. For example, there should be a gap between **"Character Attribute Modifiers"** and **"Realm Modifiers"**.
