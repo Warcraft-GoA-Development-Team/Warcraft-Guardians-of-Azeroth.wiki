@@ -98,3 +98,20 @@ random_courtier = {
 
 ## [Modifiers](https://ck2.paradoxwikis.com/Modifiers)
 Utilize the order given in [This Article](https://ck2.paradoxwikis.com/Modifiers) making a gap between the modifiers similar to how they are sectioned off. For example, there should be a gap between **"Character Attribute Modifiers"** and **"Realm Modifiers"**.
+
+<details>
+<summary>Example</summary>
+
+```
+diplomacy = 2
+combat_rating = 10
+
+demesne_size = 2
+vassal_limit = 1
+
+build_cost_modifier = 0.2
+
+vassal_opinion = 10
+general_opinion = 10
+```
+</details>
