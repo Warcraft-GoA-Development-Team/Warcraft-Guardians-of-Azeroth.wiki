@@ -2,7 +2,7 @@ Hello! In this article you will find the code style that we use for writing even
 
 # Order of Lines
 1. There should be gaps (empty lines) between the numbered groups written below. In essence, all conditions in the same number group will occur together in one code block.
-2. Inside new [Scopes](https://ck2.paradoxwikis.com/Scopes), the order begins anew.
+2. Inside new [scopes](https://ck2.paradoxwikis.com/Scopes), the order begins anew.
 <details>
 <summary>Example</summary>
 
@@ -97,7 +97,7 @@ random_courtier = {
 </details>
 
 ## [Modifiers](https://ck2.paradoxwikis.com/Modifiers)
-Utilize the order given in [this Article](https://ck2.paradoxwikis.com/Modifiers) while leaving a gap between modifiers similar to how they are sectioned off. For example, there should be a gap between **"Character Attribute Modifiers"** and **"Realm Modifiers"**.
+Utilize the order given in [this article](https://ck2.paradoxwikis.com/Modifiers) while leaving a gap between modifiers similar to how they are sectioned off. For example, there should be a gap between **"Character Attribute Modifiers"** and **"Realm Modifiers"**.
 
 <details>
 <summary>Example</summary>
