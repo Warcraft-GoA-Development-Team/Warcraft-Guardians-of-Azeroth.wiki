@@ -1,7 +1,25 @@
 Hello! In this article you will find the code style that we use in events, decisions, traits etc. It is advisable to follow this style so that different developers do not get lost in each other's code.
 
 # Order of Lines
-There should be gaps (empty lines) between the numbered groups written below. In essence, all conditions in the same number group will occur together in one code block.
+1. There should be gaps (empty lines) between the numbered groups written below. In essence, all conditions in the same number group will occur together in one code block.
+2. Inside the new [Scopes](https://ck2.paradoxwikis.com/Scopes), the order begins anew.
+<details>
+<summary>Example</summary>
+
+```
+has_dlc = "Legacy of Rome"
+
+ai = yes
+is_playable = yes
+
+any_courtier = {
+	has_dlc = "Legacy of Rome"
+	
+	ai = yes
+	is_playable = yes
+}
+```
+</details>
 
 ## [Conditions](https://ck2.paradoxwikis.com/Conditions)
 1. `has_dlc`, `is_untouchable_trigger`, `can_rule_peacefully_trigger`.
@@ -12,6 +30,38 @@ There should be gaps (empty lines) between the numbered groups written below. In
 6. Being type (`being_` traits) , race (`creature_` traits), class (`class_` traits), mana triggers (`has_5_mana_trigger`, `has_4_mana_trigger` etc.), religion, culture, other traits.
 7. Wealth, piety, prestige, society currency, offmap currency and user variables.
 8. Other conditions.
+
+<details>
+<summary>Example</summary>
+
+```
+has_dlc = "Legacy of Rome"
+
+ai = yes
+is_playable = yes
+
+independent = yes
+
+NOT = { has_character_modifier = invited_student_society_cooldown }
+
+trait = creature_troll
+religion = old_gods_worship
+
+# Other conditions (you can not write comments)
+diplomacy = 15
+has_guardian = yes
+
+any_courtier = {
+	is_untouchable_trigger = no
+	
+	is_adult = yes
+
+	has_5_mana_trigger = yes
+	
+	prestige = 1000
+}
+```
+</details>
 
 ## [Commands](https://ck2.paradoxwikis.com/Commands)
 1. `show_scope_change`, `save_event_target_as`.
