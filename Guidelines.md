@@ -1,6 +1,6 @@
 Hello! Here you will find tips or not very strict rules that we follow to make our work easier.
 # General Guidelines:
-1. If you want to commit changes that **aren't yours**, **completely generated**, or **are moved from one place to another**, please **TRY TO** write in "_**(GDC)**_" at the end of your commit message.
+1. If you want to commit changes that **aren't yours**, **are completely generated**, **moved from one place to another** or contain a lot of **deleted lines**, **commented out lines**, please **TRY TO** write in "_**(GDC)**_" at the end of your commit message.
 
 # Scripting Guidelines:
 1. We **RECOMMEND TO** use Notepad++ for scripting. In [This Article](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Notepad-Tricks) you will find the download link and some tricks.
