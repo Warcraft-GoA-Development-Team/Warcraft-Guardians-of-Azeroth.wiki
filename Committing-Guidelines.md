@@ -17,7 +17,7 @@ Further paragraphs come after blank lines.
 
 ### Example
 ```
-Add localisation for twilight hammer artifact
+Added localisation for twilight hammer artifact
 
 Added lines to 00_zuwc_united_localisation for the…
 ```
