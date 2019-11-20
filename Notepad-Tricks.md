@@ -1,5 +1,14 @@
 Hello! Most developers use [Notepad++](https://notepad-plus-plus.org/downloads/), so here we will talk about a couple of tricks in it.
 
+# Settings
+_**Importrant!**_ Click on the `Settings` menu, hit `Preferences...` and find `New Document`. Make sure you use the settings like on the screenshot above!
+
+<details>
+<summary>Settings</summary>
+
+![](https://i.ibb.co/Mg3Zx7K/image.png)
+</details>
+
 # CK2 Language
 There's a custom Notepad++ language `Warcraft-Guardians-of-Azeroth\coder_resources\CK2 Language.xml`. It's very desirable to install it. This will highlight the syntax of CK2, and it will allow you to use Right Click > `Toggle Single Line Comment`, `Block Comment` and `Block Uncomment` functions to comment out multiple lines. It also enables such functions as `View > Unfold All`, `Fold All`, `Collapse Current Level` etc.
 To install:
