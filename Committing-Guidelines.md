@@ -4,9 +4,7 @@ These guidelines are intended for developers and to keep a sort of standardizati
 ```
 Short (72 chars or less) summary
 
-More detailed explanatory text. Wrap it to 72 characters. The blank
-line separating the summary from the body is critical (unless you omit
-the body entirely).
+More detailed explanatory text.
 
 Further paragraphs come after blank lines.
 
@@ -26,8 +24,6 @@ Added lines to 00_zuwc_united_localisation for the…
 * Separate subject from body with a blank line
 * Do not end the subject line with a period
 * Capitalize the subject line and each paragraph
-* Use the imperative mood in the subject line
-* Wrap lines at 72 characters
 * Use the body to explain what and why you have done something. In most cases, you can leave out details about how a change * has been made.
 
 ### Information Given in Messages
