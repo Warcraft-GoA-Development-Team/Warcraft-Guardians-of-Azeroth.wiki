@@ -7,3 +7,6 @@ Contains balance of traits, artifacts. Of everything that affects character modi
 
 ## [Wonderful Codex of Archaedas](https://docs.google.com/spreadsheets/d/1YhRWviK9Xe4-Qoda3W0Ikr6S1rp_YNjJYhEp8fkkHik/edit?usp=sharing)
 Contains balance of wonders, buildable and historical, and their respective upgrades. Contains an isolated legend of modifier balance values unique to wonders and their upgrades.
+
+## [Religious Bonuses and Maluses](https://docs.google.com/spreadsheets/d/1YNwOD1zYTcNOOPqDi7DHihIxXEdc2ICDsFjEgCdV3kI/edit?usp=sharing)
+A list of religious bonuses and maluses.
