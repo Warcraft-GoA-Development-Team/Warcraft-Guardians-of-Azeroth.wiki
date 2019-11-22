@@ -1,30 +1,26 @@
 These guidelines are intended for developers and to keep a sort of standardization in our repository commits.
 
 ### General Commit Guidelines
-```
-Short (72 chars or less) summary
-
-More detailed explanatory text.
-
-Further paragraphs come after blank lines.
-
-- Bullet points are okay, too.
-- Typically a hyphen or asterisk is used for the bullet, followed by a
-  single space. Use a hanging indent.
-```
+* The subject line of your commit should be a short summary, around 50 characters or less.
+* The second half of your commit message, the body, should explain what was changed in greater detail.
+* You can use paragraphs and bullet points in the body, using hyphens or asterisks and a hanging indent.
+* If you use paragraphs, try to keep them separated by blank lines for improved readability.
+* If your commit is being made in reference to an issue or pull request, be sure to reference it! (#123, #567, etc)
 
 ### Example
 ```
-Added localisation for twilight hammer artifact
+Added localisation for twilight hammer artifact (Subject Line)
 
-Added lines to 00_zuwc_united_localisation for the…
+**-- Git Automatically separates the subject line and body when you go to the next line --**
+
+Added lines to "00_zuwc_united_localisation.csv" for the artifact "twilight_hammer" (Body)
 ```
 
 ### Rules for a Great Commit Message
-* Separate subject from body with a blank line
+* Separate the subject line from the body with a blank line
 * Do not end the subject line with a period
-* Capitalize the subject line and each paragraph
-* Use the body to explain what and why you have done something. In most cases, you can leave out details about how a change * has been made.
+* Capitalize the subject line and the beginning of each paragraph in your body
+* Use the body to explain what and why you have done something. In most cases, you can leave out details about how a change has been made.
 
 ### Information Given in Messages
 * Describe why a change is being made.
@@ -36,14 +32,3 @@ Added lines to 00_zuwc_united_localisation for the…
 * The first commit line is the most important.
 * Describe any limitations of the current code.
 * Do not include patch set-specific comments.
-
-### References in Commit Messages
-If the commit refers to an issue, add this information to the commit message header or body. e.g. the GitHub web platform automatically converts issue ids (e.g. #123) to links referring to the related issue.
-In header:
-```
-Fixed Issue #123
-```
-In body:
-```
-Fixes #123, where xyz..
-```
