@@ -8,9 +8,7 @@ Hello! Here you will find tips or not very strict rules that we follow to make o
 1. We **RECOMMEND TO** use Notepad++ for scripting. In [This Article](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Notepad-Tricks) you will find the download link and some tricks.
 2. **TRY TO** follow [this Code Style](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Code-Style). This unified code style allows you to save time spent interpreting the code of other developers.
 3. When you create some new script like an event, decision etc., **TRY TO** leave a comment so other developers can know context.
-4. **TRY TO** to use `weight_multiplier` instead of `mean_time_to_happen`. This makes the game less laggy.
-5. **TRY TO** add as much [Event Pre-triggers](https://ck2.paradoxwikis.com/Event_modding#Pre-triggers) and [Decision Pre-triggers](https://ck2.paradoxwikis.com/Decision_modding#Pre-triggers) as possible. This makes the game less laggy.
-6. If you change vanilla lines, **TRY TO** write comment `# Warcraft` before these lines and highlight it by making gaps (empty lines) before and after the mod lines. Example:
+4. If you change vanilla lines, **TRY TO** write comment `# Warcraft` before these lines and highlight it by making gaps (empty lines) before and after the mod lines. Example:
 ```
 prisoner = no
 
@@ -20,6 +18,10 @@ trait = creature_troll
 
 trait = greedy
 ```
+
+# Performance Guidelines
+1. **TRY TO** to use `weight_multiplier` instead of `mean_time_to_happen`. This makes the game less laggy. More info about what `weight_multiplier` is, you can find in [this Article](https://ck2.paradoxwikis.com/Event_modding#Weight_Multiplier).
+2. **TRY TO** add as much [Event Pre-triggers](https://ck2.paradoxwikis.com/Event_modding#Pre-triggers) and [Decision Pre-triggers](https://ck2.paradoxwikis.com/Decision_modding#Pre-triggers) as possible. This makes the game less laggy. Design your features so they're limited to `only_playable = yes` or `ai = no` or both.
 
 # Event Guidelines:
 1. **TRY TO** name [Event Namespaces](https://ck2.paradoxwikis.com/Event_modding#ID_and_namespace) like this: `WC + 3-2 Letters of Abbreviation`. For examples, the namespace of `wc_third_war_events.txt` is `WCTHW`.
