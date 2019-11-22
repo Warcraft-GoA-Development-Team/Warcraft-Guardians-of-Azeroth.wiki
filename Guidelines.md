@@ -22,6 +22,8 @@ trait = greedy
 # Performance Guidelines
 1. **TRY TO** to use `weight_multiplier` instead of `mean_time_to_happen`. This makes the game less laggy. More info about what `weight_multiplier` is, you can find in [this Article](https://ck2.paradoxwikis.com/Event_modding#Weight_Multiplier).
 2. **TRY TO** add as much [Event Pre-triggers](https://ck2.paradoxwikis.com/Event_modding#Pre-triggers) and [Decision Pre-triggers](https://ck2.paradoxwikis.com/Decision_modding#Pre-triggers) as possible. This makes the game less laggy. Design your features so they're limited to `only_playable = yes` or `ai = no` or both.
+3. If you're working on [Targeted Decisions](https://ck2.paradoxwikis.com/Decision_modding#Targeted_decisions), **TRY NOT TO** use `all` filter. Especially, if it's `ai_target_filter`.
+
 
 # Event Guidelines:
 1. **TRY TO** name [Event Namespaces](https://ck2.paradoxwikis.com/Event_modding#ID_and_namespace) like this: `WC + 3-2 Letters of Abbreviation`. For examples, the namespace of `wc_third_war_events.txt` is `WCTHW`.
