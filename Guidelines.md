@@ -2,6 +2,7 @@ Hello! Here you will find tips or not very strict rules that we follow to make o
 # General Guidelines:
 1. If you want to commit changes that **aren't yours**, **are completely generated**, **moved from one place to another** or contain a lot of **deleted lines**, **commented out lines**, please **TRY TO** write in "_**(GDC)**_" at the end of your commit message.
 2. **TRY TO** talk to reviewers! When you fix a bug or implement a feature mentioned in the review, say to everyone on GitHub it's fixed or implemented!
+3. **TRY TO** add `wc` at the begging of the mod-related files, so we can distinguish which files are related to the mod. Examples: `wc_third_war_events.txt`, `wc_event_modifiers.txt`.
 
 # Scripting Guidelines:
 1. We **RECOMMEND TO** use Notepad++ for scripting. In [This Article](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Notepad-Tricks) you will find the download link and some tricks.
@@ -19,6 +20,9 @@ trait = creature_troll
 
 trait = greedy
 ```
+
+# Event Guidelines:
+1. **TRY TO** name [Event Namespaces](https://ck2.paradoxwikis.com/Event_modding#ID_and_namespace) like this: `WC + 3-2 Letters of Abbreviation`. For examples, the namespace of `wc_third_war_events.txt` is `WCTHW`.
 
 # Character Guidelines:
 1. **TRY NOT TO** make character attributes higher than 25 (35 maximum). Having a higher value than this breaks certain vanilla events and balance.
