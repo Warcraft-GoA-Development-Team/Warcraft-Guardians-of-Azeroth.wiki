@@ -9,11 +9,11 @@ These guidelines are intended for developers and to keep a sort of standardizati
 
 ### Example
 ```
-Added localisation for twilight hammer artifact (Subject Line)
+Added localisation for twilight hammer artifact <-- (Subject Line)
 
 **-- Git Automatically separates the subject line and body when you go to the next line --**
 
-Added lines to "00_zuwc_united_localisation.csv" for the artifact "twilight_hammer" (Body)
+Added lines to "00_zuwc_united_localisation.csv" for the artifact "twilight_hammer" <-- (Body)
 ```
 
 ### Rules for a Great Commit Message
