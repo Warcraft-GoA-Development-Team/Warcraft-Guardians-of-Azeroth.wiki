@@ -21,6 +21,14 @@ Also `charinfo` allows to see _**Event Flags**_ and _**Event Variables**_. It ma
 
 </details>
 
+`charinfo` makes visible Event ID and Event Scopes, it's useful for developers.
+
+<details>
+<summary>Click to expand</summary>
+
+![](https://i.ibb.co/t2wqzF5/image.png)
+</details>
+
 # observe
 Well, it's an indispensable command for testing. It's well described in the [Console Commands](https://ck2.paradoxwikis.com/Console_commands). It allows to play even unplayable characters like courtiers, theocrats and see their possible decisions.
 
