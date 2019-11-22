@@ -2,7 +2,7 @@ Hello! Here you will find tips or not very strict rules that we follow to make o
 # General Guidelines:
 1. If you want to commit changes that **aren't yours**, **are completely generated**, **moved from one place to another** or contain a lot of **deleted lines**, **commented out lines**, please **TRY TO** write in "_**(GDC)**_" at the end of your commit message.
 2. **TRY TO** talk to reviewers! When you fix a bug or implement a feature mentioned in the review, say to everyone on GitHub it's fixed or implemented!
-3. **TRY TO** add `wc` at the beginning of the mod-related files, so we can distinguish which files are related to the mod. Examples: `wc_third_war_events.txt`, `wc_event_modifiers.txt`.
+3. **TRY TO** add `wc` at the beginning of mod-related files, so we can distinguish which files are related to the mod. Examples: `wc_third_war_events.txt`, `wc_event_modifiers.txt`.
 
 # Scripting Guidelines:
 1. We **RECOMMEND TO** use Notepad++ for scripting. In [This Article](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Notepad-Tricks) you will find the download link and some tricks.
@@ -32,3 +32,7 @@ trait = greedy
 
 # Localization Guidelines:
 1. **TRY TO** add new localization at the end of the file.
+2. **TRY TO** to write localization of decision names, modifier names, event titles, trait names etc. following these rules:
+   - Capitalize nouns, verbs and adjectives. Example: `Use Poisonous Gas`, `Conjured Food for Poor`.
+   - Skip articles except `the` article when it is the only object in the world. Normal examples: `Subdue Void Creature`, `Increases §GDeath Knight Level Up Chance§!`. Examples with `the`: `Restore the Empire of Zul`, `Join the Black Empire`.
+   - Write them as short and clear as possible.
