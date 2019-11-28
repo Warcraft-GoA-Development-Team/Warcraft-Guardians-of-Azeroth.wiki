@@ -1,4 +1,4 @@
-Here we will describe the tricks that you may need when writing changelogs or comments on GitHub.
+Here we will describe the tricks that you may need when writing changelogs or comments on GitHub. If you want more information, you can find it [Here](https://guides.github.com/features/mastering-markdown/).
 
 # Ctrl+V Images
 Github supports the copypasting of images: _**Print Screen**_ the game and _**Ctrl+V**_ inside your comment or changelog.
