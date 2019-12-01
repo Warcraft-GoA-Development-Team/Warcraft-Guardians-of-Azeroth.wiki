@@ -41,7 +41,7 @@ It will move you to the page called _**Files changed**_. In addition to the _**A
 
 So, what do we see here? First of all, there is the comment section and the 3 types of reviews: _**Comment**_, _**Request changes**_ and _**Approve**_. Use _**Approve**_ comment only if you think everything is balanced and bug-free. Otherwise, leave either _**Comment**_ (if it's a general feedback) or _**Request changes**_ (if it's buggy or really unbalanced).
 
-**We strongly recommend** you to check [These Text Tricks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Text-Tricks-on-GitHub). They will make communication with the developers easy and beautiful.
+**We strongly recommend** you to check [These Text Tricks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Text-Tricks-on-GitHub). They will make communication with the developers easy and beautiful for clear and concise.
 
 ![](https://i.ibb.co/1mbDVYx/image.png)
 
