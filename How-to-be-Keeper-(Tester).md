@@ -3,7 +3,7 @@ Hello! This article will attempt to explain how one can test and review upcoming
 First, you need to make sure you have the GitHub current version of the mod on your computer. You can learn how you can get it in [This Manual](https://www.moddb.com/mods/warcraft-kings-of-azeroth/features/how-to-get-early-version). Remember the details on how to switch branches and view pull requests (PRs), it's very important for Keepers to know how to use these functions.
 
 # Finding Requested Reviews
-So, you have a GitHub account, the early version, and you're ready for testing! Most likely, someone has already requested your review. If it's not requested, ask developers where they need your review. You can check review requests in **_Pull requests > Review requests_**.
+So, you have a GitHub account, the early version, and you're ready for testing! Most likely, someone has already requested your review. If it's not requested, ask developers where they need your review. You can check review requests in **_Pull requests > Review requests_**. Also you can visit this page by [Clicking Here](https://github.com/pulls/review-requested).
 
 ![](https://i.ibb.co/ys3Q7yk/image.png)
 ![](https://i.ibb.co/tCJ0bgT/image.png)
