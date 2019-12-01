@@ -52,4 +52,4 @@ If you're experienced in modding, you can even check the files yourself. They're
 ![](https://i.ibb.co/54rVFqr/image.png)
 
 # End Words
-That's all! If something isn't clear, DM Zumbak! Good luck with testing!
+That's all! If something isn't clear, Private Message Zumbak on our [Discord](https://discordapp.com/invite/GKTYkFr)! Good luck with testing!
