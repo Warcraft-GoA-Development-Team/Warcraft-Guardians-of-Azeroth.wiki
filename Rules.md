@@ -12,3 +12,11 @@ Hello! Here you will find a list of rules that we follow in order not to break a
 
 # Localization Rules:
 1. **DO NOT** open `.csv` files in any program except [_**OpenOffice Calc**_](https://www.openoffice.org/download/index.html) using [These Settings](https://ck2.paradoxwikis.com/Localisation#OpenOffice_Calc.2FLibreOffice_Calc). If you open Russian localization files, use `Cyrillic (Windows-1251)` instead of `Western Europe (Windows-1252/WinLatin 1)`.
+2. **DO NOT** change `00_Barony_names.csv`, `00_County_names.csv`, `00_Duchy_names.csv`, `00_Empire_names`, `00_Kingdom_names.csv`, `00_Province_names.csv`, it's auto-generated content. Your localization there just will disappear. _**BUT!**_ If you want to translate a title or province name, copy the title or province code name (text from the first column like `k_orsis`, `k_orsis_adj`) and paste into `000_Other_title_names.csv` or create a new file (file must start with `000_`) and write localization there. Localization in `000_Other_title_names.csv` or your new file will overwrite auto-generated localization.
+<details>
+<summary>Example</summary>
+
+![](https://i.ibb.co/8mk0jBS/image.png)
+![](https://i.ibb.co/4S1PWXT/image.png)
+
+</details>
