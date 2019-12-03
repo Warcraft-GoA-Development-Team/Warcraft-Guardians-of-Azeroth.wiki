@@ -7,7 +7,7 @@ These guidelines are intended for developers and to keep a sort of standardizati
 * If you use paragraphs, try to keep them separated by blank lines for improved readability.
 * If your commit is being made in reference to an issue or pull request, be sure to reference it! (#123, #567, etc)
 
-### Example
+### Examples
 ```
 Added localisation for twilight hammer artifact <-- (Subject Line)
 
@@ -15,6 +15,9 @@ Added localisation for twilight hammer artifact <-- (Subject Line)
 
 Added lines to "00_zuwc_united_localisation.csv" for the artifact "twilight_hammer" <-- (Body)
 ```
+[Click Here to See 1st Exemplary Commit](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/commit/6470679c3b890da19690a9f4ee0df80f7834287e)
+
+[Click Here to See 2nd Exemplary Commit](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/commit/88b34a375aa910a0163e60766db1068138d3e278)
 
 ### Rules for a Great Commit Message
 * Separate the subject line from the body with a blank line
