@@ -3,9 +3,11 @@ Hello! Here you will find tips or not very strict rules that we follow to make o
 1. If you want to commit changes that **aren't yours**, **are completely generated**, **moved from one place to another** or contain a lot of **deleted lines**, **commented out lines**, please **TRY TO** write in "_**(GDC)**_" at the end of your commit message.
 2. **TRY TO** talk to reviewers! When you fix a bug or implement a feature mentioned in the review, say to everyone on GitHub it's fixed or implemented!
 3. **TRY TO** add `wc` at the beginning of non-vanilla files (created for this mod), so we can distinguish which files are related to the mod. Examples: `wc_third_war_events.txt`, `wc_event_modifiers.txt`.
+4. **PLEASE** read [https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Console-Tricks](these Console Tricks). They will help in testing.
+5. **PLEASE** read [these GitHub Text Tricks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Text-Tricks-on-GitHub). They will help in communicating on GitHub.
 
 # Scripting Guidelines:
-1. We **RECOMMEND TO** use Notepad++ for scripting. In [This Article](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Notepad-Tricks) you will find the download link and some tricks.
+1. We **RECOMMEND TO** use Notepad++ for scripting. In [these Notepad Tricks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Notepad-Tricks) you will find the download link and some tricks.
 2. **TRY TO** follow [this Code Style](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Code-Style). This unified code style allows you to save time spent interpreting the code of other developers.
 3. When you create some new script like an event, decision etc., **TRY TO** leave a comment so other developers can know context.
 4. If you change vanilla lines, **TRY TO** write comment `# Warcraft` before these lines and highlight it by making gaps (empty lines) before and after the mod lines.
@@ -24,7 +26,7 @@ trait = greedy
 </details>
 
 # Performance Guidelines
-1. **TRY TO** to use `weight_multiplier` instead of `mean_time_to_happen`. This makes the game less laggy. More info about what `weight_multiplier` is, you can find in [this Article](https://ck2.paradoxwikis.com/Event_modding#Weight_Multiplier).
+1. **TRY TO** to use `weight_multiplier` instead of `mean_time_to_happen`. This makes the game less laggy. More info about what `weight_multiplier` is, you can find in [this Event Modding Article](https://ck2.paradoxwikis.com/Event_modding#Weight_Multiplier).
 2. **TRY TO** add as much [Event Pre-triggers](https://ck2.paradoxwikis.com/Event_modding#Pre-triggers) and [Decision Pre-triggers](https://ck2.paradoxwikis.com/Decision_modding#Pre-triggers) as possible. This makes the game less laggy. Design your features so they're limited to `only_playable = yes` or `ai = no` or both.
 3. If you're working on [Targeted Decisions](https://ck2.paradoxwikis.com/Decision_modding#Targeted_decisions), **TRY NOT TO** use `all` filter. Especially, if it's `ai_target_filter`.
 
