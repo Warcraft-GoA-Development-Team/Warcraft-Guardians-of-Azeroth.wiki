@@ -1,3 +1,5 @@
+A list of terms that we use.
+
 ## Evil Religions
 **Death God**, **Sargerite**, Shath'yar religions are called **Evil**. They have special [**Evil Governments**](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/_new#evil-governments) and CBs. Many events are disabled for them.
 
