@@ -22,7 +22,7 @@ any_courtier = {
 </details>
 
 ## [Conditions](https://ck2.paradoxwikis.com/Conditions)
-1. `has_dlc`, `is_untouchable_trigger`, `can_rule_peacefully_trigger`.
+1. `has_dlc`, `is_alive`, `is_dying`, `is_untouchable_trigger`, `can_rule_peacefully_trigger`.
 2. `ai`, `is_playable`, `is_adult`, `is_incapable`, `prisoner`, `is_inaccessible_trigger`.
 3. `is_ruler`, `is_landed`, `independent`, `is_tributary`, `mercenary`, `holy_order`, `controls_religion`, `is_offmap_governor`, `government`, `tier`, `war`, `in_revolt`.
 4. `character`, `is_within_diplo_range`, `same_realm`.
