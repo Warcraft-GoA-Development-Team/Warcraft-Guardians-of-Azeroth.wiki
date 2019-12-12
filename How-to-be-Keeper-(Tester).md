@@ -5,25 +5,45 @@ First, you need to make sure you have the GitHub current version of the mod on y
 # Finding Requested Reviews
 So, you have a GitHub account, the early version, and you're ready for testing! Most likely, someone has already requested your review. If it's not requested, ask developers where they need your review. You can check review requests in **_Pull requests > Review requests_**. Also you can visit this page by [Clicking Here](https://github.com/pulls/review-requested).
 
+<details>
+<summary>Images</summary>
+
 ![](https://i.ibb.co/ys3Q7yk/image.png)
 ![](https://i.ibb.co/tCJ0bgT/image.png)
 
+</details>
+
 Here you can see Pull Requests where your review is needed. Clicking on them will open a PR. Do it now!
 
+<details>
+<summary>Images</summary>
+
 ![](https://i.ibb.co/FqNS3qT/image.png)
+
+</details>
 
 # Preparing for Testing
 The first comment (see the screenshot below) is the most important part. It explains all the changes and how to quickly test them. Respect your time! If the first comment isn't clear, write a comment on the PR asking for clarifications. Comment writing is available at the bottom of the PR page.
 
 After the changes are clear to you - it's time to switch your current branch to the branch of the PR. The branch name (see screenshot below) is mentioned right after the name of the PR itself.
 
+<details>
+<summary>Images</summary>
+
 ![](https://i.ibb.co/2WQXZfZ/image.png)
+
+</details>
 
 Let's open Github Desktop and switch to a branch by selecting one in the list.
 
 Do not forget to **_Fetch_** and **_Pull_** the branch before testing by clicking on the **_Fetch origin_** or **_Pull origin_** button. If after clicking on the **_Fetch origin_** button, you see **_Pull origin_**, it means your branch needs updating. Do it by clicking on this **_Pull origin_** button. It's extremely important to keep your local branch updated, otherwise you will be working with outdated content. Do **_Fetch_** everytime you switch the branch!
 
+<details>
+<summary>Images</summary>
+
 ![](https://i.ibb.co/4Fg2s4v/image.png)
+
+</details>
 
 The preparations are finished. It's time to start the game and run the early version.
 
@@ -35,7 +55,12 @@ After testing, it's time to write your feedback and mention found bugs.
 
 Let's open the page of the PR we're testing and notice a button called _**Add review**_.
 
+<details>
+<summary>Images</summary>
+
 ![](https://i.ibb.co/JcTR0hq/image.png)
+
+</details>
 
 It will move you to the page called _**Files changed**_. In addition to the _**Add review**_ button, you can get here by clicking on _**Files changed**_ on the main page of the PR.
 
@@ -43,13 +68,32 @@ So, what do we see here? First of all, there is the comment section and the 3 ty
 
 **We strongly recommend** you to check [These Text Tricks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Text-Tricks-on-GitHub). They will make communication with the developers easy and beautiful for clear and concise.
 
+<details>
+<summary>Images</summary>
+
 ![](https://i.ibb.co/1mbDVYx/image.png)
 
-# Reviewing Code
+</details>
 
+# Reviewing Code
 If you're experienced in modding, you can even check the files yourself. They're visible on the _**Files changed**_ page. By clicking on _**+**_ and dragging it down (if you want to select more than one line), you can mention the lines of code in your review.
 
+<details>
+<summary>Images</summary>
+
 ![](https://i.ibb.co/54rVFqr/image.png)
+
+</details>
+
+### Sorting Localization Files
+If your goal is to proofread localization, you can sort files. Being on the _**Files changed**_ page, click on **_File filter..._** and deselect all the file types except **_.csv_**. It will hide all the files except localization ones.
+
+<details>
+<summary>Images</summary>
+
+![](https://i.ibb.co/wyQf5ty/image.png)
+
+</details>
 
 # End Words
 That's all! If something isn't clear, Private Message Zumbak on our [Discord](https://discordapp.com/invite/GKTYkFr)! Good luck with testing!
