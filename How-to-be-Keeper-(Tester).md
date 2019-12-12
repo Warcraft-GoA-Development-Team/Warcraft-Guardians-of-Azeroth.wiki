@@ -85,8 +85,8 @@ If you're experienced in modding, you can even check the files yourself. They're
 
 </details>
 
-### Sorting Localization Files
-If your goal is to proofread localization, you can sort files. Being on the _**Files changed**_ page, click on **_File filter..._** and deselect all the file types except **_.csv_**. It will hide all the files except localization ones.
+### Filtering Localization Files
+If your goal is to proofread localization, you can filter files. Being on the _**Files changed**_ page, click on **_File filter..._** and deselect all the file types except **_.csv_**. It will hide all the files except localization ones.
 
 <details>
 <summary>Images</summary>
