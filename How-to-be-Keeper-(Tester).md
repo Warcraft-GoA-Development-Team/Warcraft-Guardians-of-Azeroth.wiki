@@ -85,6 +85,15 @@ If you're experienced in modding, you can even check the files yourself. They're
 
 </details>
 
+You can even suggest some specific change to the line you selected by clicking on **_Insert a suggestion_**. This is especially useful if you want to suggest changing some localization the way you see it.
+
+<details>
+<summary>Images</summary>
+
+![](https://i.ibb.co/QkmqS98/image.png)
+
+</details>
+
 ### Filtering Localization Files
 If your goal is to proofread localization, you can filter files. Being on the _**Files changed**_ page, click on **_File filter..._** and deselect all the file types except **_.csv_**. It will hide all the files except localization ones.
 
