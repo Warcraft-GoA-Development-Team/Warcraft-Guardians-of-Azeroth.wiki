@@ -1,1 +1,3 @@
-Test1
+- Guides
+  - General
+    - [Console Tricks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Console-Tricks)
