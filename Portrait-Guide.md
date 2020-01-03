@@ -1,11 +1,14 @@
-I'm going to try to explain `position.txt` and `light.txt` located in `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits\<portrait name>`. These files contain model coordoinates and angles for use in the WoW Model Viewer. We have these files so we can place models in the same position many times. _**ALWAYS CREATE SUCH FILES WHEN YOU ADD PORTRAITS FOR A NEW RACE!**_
+In this guide, I'm going to try to explain how we add portraits. Before you start, to learn basic things, read [the Portrait Modding Article](https://ck2.paradoxwikis.com/Portrait_modding). I recommend you to read only the **_Custom ethnicities_** paragraph, but you can read more if you want.
 
-First thing, _**NEVER ROTATE THE CAMERA!**_ This will make the coordoinates and angles useless. If you did it accidentally, just reload the model by switching to another model and back.
+# Saving positions in Model Viewer
+I'm going to try to explain `position.txt` and `light.txt` located in `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits\<portrait name>`. These files contain model coordoinates and angles for use in the WoW Model Viewer. We have these files so we can place models in the same position many times. **ALWAYS CREATE SUCH FILES WHEN YOU ADD PORTRAITS FOR A NEW RACE!**
 
-# position.txt
-The first three numbers from `position.txt` are model coordinates that can be used in `View` > `Show model control` > `Position`, X, Y, Z respectively. The last three numbers are rotation angles, they can be used in the same place, they're rX, rY, rZ respectively.
+First thing, **NEVER ROTATE THE CAMERA!** This will make the coordoinates and angles useless. If you did it accidentally, just reload the model by switching to another model and back.
 
-# light.txt
-The first three numbers from `light.txt` are light sourse coordoinates that can be used in `View` > `Show light control` > `Position XYZ`, X, Y, Z respectively. _**DON'T FORGET TO CHECK OFF**_ `Relative`_**!**_ Otherwise, the light sourse won't work. The last number from `light.txt` is a brightness of `Ambience` color. `Ambience` _**COLOR MUST BE COLORLESS!**_ To set the brightness, click on the color and select the right brightness.
+## position.txt
+The first three numbers from `position.txt` are model coordinates that can be used in _**View**_ > _**Show model control**_ > _**Position**_, X, Y, Z respectively. The last three numbers are rotation angles, they can be used in the same place, they're rX, rY, rZ respectively.
+
+## light.txt
+The first three numbers from `light.txt` are light sourse coordoinates that can be used in `View` > `Show light control` > `Position XYZ`, X, Y, Z respectively. **DON'T FORGET TO CHECK OFF _Relative_!** Otherwise, the light sourse won't work. The last number from `light.txt` is a brightness of _**Ambience**_ color. **_Ambience_ COLOR MUST BE COLORLESS!** To set the brightness, click on the color and select the right brightness.
 
 Ok, now the model is in the same position and the light settings are the same. Take a screenshot and cut a portrait out.
