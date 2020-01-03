@@ -1,6 +1,10 @@
-In this guide, I'm going to try to explain how we add portraits. Before you start, to learn basic things, read [the Portrait Modding Article](https://ck2.paradoxwikis.com/Portrait_modding). I recommend you to read only the **_Custom ethnicities_** paragraph, but you can read more if you want.
+In this guide, I'll describe how we add portraits. Before you start, to learn basic things, read [the Portrait Modding Article](https://ck2.paradoxwikis.com/Portrait_modding). I recommend you to read only the **_Custom ethnicities_** paragraph, but you can read more if you want.
+
+# Preparations
+First, let's install [the Model Viewer](https://wowmodelviewer.net/new/download/), a programm that allows to export WoW models.
 
 # Saving positions in Model Viewer
+Now let's open the Model Viewer and find the model we want.
 I'm going to try to explain `position.txt` and `light.txt` located in `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits\<portrait name>`. These files contain model coordoinates and angles for use in the WoW Model Viewer. We have these files so we can place models in the same position many times. **ALWAYS CREATE SUCH FILES WHEN YOU ADD PORTRAITS FOR A NEW RACE!**
 
 First thing, **NEVER ROTATE THE CAMERA!** This will make the coordoinates and angles useless. If you did it accidentally, just reload the model by switching to another model and back.
