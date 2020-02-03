@@ -6,5 +6,8 @@ A list of terms that we use.
 ## Evil Governments
 **Undead Horde**, **Demonic Legion** and **Black Pact** governments are called **Evil**.
 
+## Dark Religions
+Religions of **Fel**, **Necromantic**, **Void** religion groups and **Helya**, **Loken**, **Hakkari** religions are called **Dark**.
+
 ## Secular Religions
 Religions without religious practices are called **Secular**. Such religions are **Arcane**, **Draconic**, **Elementalist**, **Fel**, **Necromantic**, **Nerubian**, **Secular** religion groups.
