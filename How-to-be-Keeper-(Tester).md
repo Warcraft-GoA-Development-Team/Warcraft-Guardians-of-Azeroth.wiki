@@ -76,7 +76,7 @@ So, what do we see here? First of all, there is the comment section and the 3 ty
 </details>
 
 # Reviewing Code
-If you're experienced in modding, you can even check the files yourself. They're visible on the _**Files changed**_ page. By clicking on _**+**_ and dragging it down (if you want to select more than one line), you can mention the lines of code in your review.
+If you're experienced in modding or want to proofread some localization, you can even check the files yourself. They're visible on the _**Files changed**_ page. By clicking on _**+**_ and dragging it down (if you want to select more than one line), you can mention the lines of code in your review.
 
 <details>
 <summary>Images</summary>
