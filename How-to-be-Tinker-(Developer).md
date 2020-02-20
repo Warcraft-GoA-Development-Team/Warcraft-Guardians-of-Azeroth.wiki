@@ -11,3 +11,9 @@ If you work on new features or want to know more, you better read [This](https:/
 
 # Rules and Guidelines
 Before starting any work, I would recommend you reading [These Rules](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Rules) and [These Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Guidelines), they can help you avoid problems and give important information about different aspects.
+
+# Learning all the Aspects of GitHub
+If you're a developer who works on big features, you better know all GitHub's tools. I would recommend reading these guides:
+- [Hello World](https://guides.github.com/activities/hello-world/)
+- [Issues](https://guides.github.com/features/issues/)
+- [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
