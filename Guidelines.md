@@ -44,7 +44,7 @@ trait = greedy
 1. **TRY NOT TO** change province attributes without changing `Warcraft-Guardians-of-Azeroth\map\provinceDef.xls`. This is because the next map generation will clear all of your changes. For more information, [Visit this Utility Guide]( https://forum.paradoxplaza.com/forum/index.php?threads/tutorial-tool-how-to-fill-a-custom-map.697082/). **DO NOT** open this `provinceDef.xls` in any program except _**Microsoft Excel 2010 or 2013 or 2016**_.
 
 # Icon Guidelines:
-1. `province_settlement_frame_<Graphical Culture>.dds` and `province_capital_settlement_frame_<Graphical Culture>.dds` are two times less saturated than the original image.
+1. `province_settlement_frame_<Graphical Culture>.dds` and `province_capital_settlement_frame_<Graphical Culture>.dds` are 4 times less saturated than the original image.
 
 # Localization Guidelines:
 1. **TRY TO** add new localization at the end of the file.
