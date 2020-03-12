@@ -25,6 +25,8 @@ trait = greedy
 ```
 </details>
 
+5. We **RECOMMEND TO** read [the Troubleshooting Article](https://ck2.paradoxwikis.com/Troubleshooting) to find bugs easier. It's not said in the article, but to see the full error log you need to write these arguments: `-debug -debugscripts -fullhistoricalsetuplog -scriptlog`.
+
 # Performance Guidelines:
 1. **TRY TO** to use `weight_multiplier` instead of `mean_time_to_happen`. This makes the game less laggy. More info about what `weight_multiplier` is, you can find in [this Event Modding Article](https://ck2.paradoxwikis.com/Event_modding#Weight_Multiplier).
 2. **TRY TO** add as much [Event Pre-triggers](https://ck2.paradoxwikis.com/Event_modding#Pre-triggers) and [Decision Pre-triggers](https://ck2.paradoxwikis.com/Decision_modding#Pre-triggers) as possible. This makes the game less laggy. Design your features so they're limited to `only_playable = yes` or `ai = no` or both.
