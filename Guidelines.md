@@ -42,7 +42,7 @@ trait = greedy
 1. We **RECOMMEND TO** take a look at [This Tool](https://forum.paradoxplaza.com/forum/index.php?threads/tutorial-tool-how-to-fill-a-custom-map.697082/). Besides the main function, it includes `char_creator.bat`, a character generator that can help you a lot. It's able to generate a whole dynasty!
 2. **TRY NOT TO** make character attributes higher than 25 (35 maximum). Having a higher value than this breaks certain vanilla events and balance.
 
-# Province Guidelines:
+# Province/Title Guidelines:
 1. **TRY NOT TO** change province attributes without changing `Warcraft-Guardians-of-Azeroth\map\provinceDef.xls`. This is because the next map generation will clear all of your changes. For more information, [Visit this Utility Guide]( https://forum.paradoxplaza.com/forum/index.php?threads/tutorial-tool-how-to-fill-a-custom-map.697082/). **DO NOT** open this `provinceDef.xls` in any program except _**Microsoft Excel 2010 or 2013 or 2016**_.
 
 # Icon Guidelines:
