@@ -50,6 +50,7 @@ trait = greedy
 - +2 built holdings and slots if the province has known a known big city, castle, etc.
 - +3 built holdings and slots if the province has known a known major city, castle, etc.
 - -1 built holding and slot if the province is a wasteland.
+3. We **RECOMMEND TO** name provinces/titles short. Avoid 2-words titles and use of "of" in your names.
 
 # Icon Guidelines:
 1. `province_settlement_frame_<Graphical Culture>.dds` and `province_capital_settlement_frame_<Graphical Culture>.dds` are 4 times less saturated than the original image.
