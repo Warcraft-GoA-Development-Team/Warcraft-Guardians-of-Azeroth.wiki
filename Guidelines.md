@@ -52,6 +52,7 @@ trait = greedy
 - -1 built holding and slot if the province is a wasteland.
 3. We **RECOMMEND TO** name provinces/titles short. Avoid 2-words titles and use of "of" in your names.
 4. **TRY NOT TO** change titles in `01_landed_titles.txt`. It's an auto-generated file. Instead of it, use overwrite files. The file names should start with `z_`. To overwrite the title, you must use the exact same name (`k_gilneas`, `e_kaldorei`, etc.).
+5. **TRY NOT TO** make duchies too big. A normal duchy should have a maximum of 4 de-jure counties.
 
 # Icon Guidelines:
 1. `province_settlement_frame_<Graphical Culture>.dds` and `province_capital_settlement_frame_<Graphical Culture>.dds` are 4 times less saturated than the original image.
