@@ -57,6 +57,9 @@ trait = greedy
 # Icon Guidelines:
 1. `province_settlement_frame_<Graphical Culture>.dds` and `province_capital_settlement_frame_<Graphical Culture>.dds` are 4 times less saturated than the original image.
 
+# Portrait Guidelines:
+1. **TRY TO** compare the distance between the eyes and their position of your portrait to the vanilla portrait. One vanilla exemplar is located in `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits`, the file is `western_male_base_1.tga`. It's done to make sure your portrait isn't too close/far and positioned right.
+
 # Localization Guidelines:
 1. **TRY TO** add new localization at the end of the file.
 2. **TRY TO** to write the localization of decision names, modifier names, event titles, trait names etc. while following these rules:
