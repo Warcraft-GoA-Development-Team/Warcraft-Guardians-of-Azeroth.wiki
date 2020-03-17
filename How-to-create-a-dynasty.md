@@ -29,8 +29,8 @@ If there's no needed dynasty, define a new one in the file of your culture. If t
 7. Selecting **_Start ID_**, **TRY TO** leave gaps between dynasties, so there's space for more characters if we need to add more.
 
 When generation is done, you need to insert characters in the file mentioned in the 5th guideline above.
-Right after generated content is inserted, commit and don't forget to write _**GDC**_ in your commit comment. Trait, name changing will be done in the next commits. We do it to separate generated content from your manual changes.
 
+Right after generated content is inserted, commit and don't forget to write _**GDC**_ in your commit comment. Trait, name changing will be done in the next commits. We do it to separate generated content from your manual changes.
 
 ## Post-generation guidelines:
 1. **TRY TO** to add comments:
