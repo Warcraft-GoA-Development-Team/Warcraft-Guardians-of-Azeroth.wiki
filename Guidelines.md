@@ -39,7 +39,7 @@ trait = greedy
 1. Artifact icons (sprites) are declared in `Warcraft-Guardians-of-Azeroth\interface\wc_treasury.gfx`.
 
 # Character Guidelines:
-1. We **RECOMMEND TO** take a look at [This Tool](https://forum.paradoxplaza.com/forum/index.php?threads/tutorial-tool-how-to-fill-a-custom-map.697082/). Besides the main function, it includes `char_creator.bat`, a character generator that can help you a lot. It's able to generate a whole dynasty!
+1. If you plan to add new characters, we **RECOMMEND TO** take a look at [This How To Create Dynasty](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/How-to-create-a-dynasty-characters) guidelines.
 2. **TRY NOT TO** make character attributes higher than 25 (35 maximum). Having a higher value than this breaks certain vanilla events and balance.
 
 # Province/Title Guidelines:
