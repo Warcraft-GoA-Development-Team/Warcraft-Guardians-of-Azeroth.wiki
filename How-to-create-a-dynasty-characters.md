@@ -41,4 +41,14 @@ Right after generated content is inserted, commit and don't forget to write _**G
 
 
 # Writing title history
-I hope you haven't closed the generator yet, right? When you generate characters, you may notice lines appearing in `cmd.exe`.
+I hope you haven't closed the generator yet, right? When you generate characters, you may notice lines appearing in `cmd.exe`:
+<details>
+<summary>Click to expand</summary>
+
+![](https://i.ibb.co/VjCvBY2/image.png)
+
+</details>
+
+You need to copy these lines in `history\titles` files. How to copy from `cmd.exe` is explained [Here](https://superuser.com/questions/295370/how-to-copy-text-in-the-windows-command-line-cmd).
+
+Pick a few titles you want this character to have. Usually the title name in the files and in-game are the same. The first letter in the file name is tier: `e_` is an empire, `k_` is a kingdom, `d_` is a duchy, `c_` is a county, `b_` is a barony.
