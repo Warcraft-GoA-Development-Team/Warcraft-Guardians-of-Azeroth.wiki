@@ -41,5 +41,4 @@ Right after generated content is inserted, commit and don't forget to write _**G
 
 
 # Writing title history
-
-#
+I hope you haven't closed the generator yet, right? When you generate characters, you may notice lines appearing in `cmd.exe`.
