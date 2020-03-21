@@ -110,5 +110,6 @@ Finalizing the said, your job is to find PRs to review in [This List](https://gi
 **There are a few rules/guidelines we follow:**
 1) **Review at least one PR per week! If you are not active for two weeks, we exclude you!** This is necessary for us to keep pace and not stagnate.
 2) **If you're an active tester, we will promote you to Senior Keeper.** The senior keepers co-exist together with the developers in the development chat and get a percent of Patreon donations.
+3) **TRY TO** review PRs with the highest priority.
 
 That's all! If something isn't clear, Private Message Zumbak on our [Discord](https://discordapp.com/invite/GKTYkFr)! Good luck with testing!
