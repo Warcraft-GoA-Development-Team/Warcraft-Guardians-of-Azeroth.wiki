@@ -3,7 +3,7 @@ Hello! This article will attempt to explain how one can test and review upcoming
 First, you need to make sure you have the GitHub current version of the mod on your computer. You can learn how you can get it in [This Manual](https://www.moddb.com/mods/warcraft-kings-of-azeroth/features/how-to-get-early-version). Remember the details on how to switch branches and view pull requests (PRs), it's very important for Keepers to know how to use these functions.
 
 # Finding Requested Reviews
-So, you have a GitHub account, the early version, and you're ready for testing! Most likely, someone has already requested your review. If it's not requested, ask developers where they need your review. You can check review requests in **_Pull requests > Review requests_**. Also you can visit this page by [Clicking Here](https://github.com/pulls/review-requested).
+So, you have a GitHub account, the early version, and you're ready for testing! Most likely, someone has already requested your review. If it's not requested, ask developers where they need your review. You can check review requests in **_Pull requests > Review requests_**. Also, you can visit this page by [Clicking Here](https://github.com/pulls/review-requested).
 
 <details>
 <summary>Images</summary>
@@ -34,9 +34,9 @@ After the changes are clear to you - it's time to switch your current branch to 
 
 </details>
 
-Let's open Github Desktop and switch to a branch by selecting one in the list.
+Let's open Github Desktop and switch to your branch by selecting one on the list.
 
-Do not forget to **_Fetch_** and **_Pull_** the branch before testing by clicking on the **_Fetch origin_** or **_Pull origin_** button. If after clicking on the **_Fetch origin_** button, you see **_Pull origin_**, it means your branch needs updating. Do it by clicking on this **_Pull origin_** button. It's extremely important to keep your local branch updated, otherwise you will be working with outdated content. Do **_Fetch_** everytime you switch the branch!
+Do not forget to **_Fetch_** and **_Pull_** the branch before testing by clicking on the **_Fetch origin_** or **_Pull origin_** button. If after clicking on the **_Fetch origin_** button, you see **_Pull origin_**, it means your branch needs updating. Do it by clicking on this **_Pull origin_** button. It's extremely important to keep your local branch updated, otherwise, you will be working with outdated content. Do **_Fetch_** every time you switch the branch!
 
 <details>
 <summary>Images</summary>
