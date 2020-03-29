@@ -61,7 +61,7 @@ trait = greedy
 
 # Portrait Guidelines:
 1. **TRY TO** compare the distance between the eyes and their position of your portrait to the vanilla portrait. One vanilla exemplar is located in `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits`, the file is `western_male_base_1.tga`. It's done to make sure your portrait isn't too close/far and positioned right.
-2. We **RECOMMEND** turning your portrait model -65 degrees. This is the most common rotation angle we use.
+2. We **RECOMMEND** turning your portrait model -65 degrees (I mean left-right, ignore up-down direction). This is the most common rotation angle we use.
 
 # Localization Guidelines:
 1. **TRY TO** add new localization at the end of the file.
