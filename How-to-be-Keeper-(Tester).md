@@ -25,7 +25,7 @@ Here you can see Pull Requests where your review is needed. Clicking on them wil
 # Preparing for Testing
 The first comment (see the screenshot below) is the most important part. It explains all the changes and how to quickly test them. Respect your time! If the first comment isn't clear, write a comment on the PR asking for clarifications. Comment writing is available at the bottom of the PR page.
 
-After the changes are clear to you - it's time to switch your current branch to the branch of the PR. The branch name (see screenshot below) is mentioned right after the name of the PR itself.
+After the changes are clear to you, it's time to switch your current branch to the branch of the PR. The branch name of the PR is mentioned right after the name of the PR itself (see screenshot below).
 
 <details>
 <summary>Images</summary>
