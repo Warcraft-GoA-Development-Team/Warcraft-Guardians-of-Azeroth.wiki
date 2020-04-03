@@ -32,6 +32,50 @@ trait = greedy
 2. **TRY TO** add as much [Event Pre-triggers](https://ck2.paradoxwikis.com/Event_modding#Pre-triggers) and [Decision Pre-triggers](https://ck2.paradoxwikis.com/Decision_modding#Pre-triggers) as possible. This makes the game less laggy. Design your features so they're limited to `only_playable = yes` or `ai = no` or both.
 3. If you're working on [Targeted Decisions](https://ck2.paradoxwikis.com/Decision_modding#Targeted_decisions), **TRY NOT TO** use `all` filter. Especially, if it's `ai_target_filter`.
 
+# Culture names/dynasties guidelines:
+1. If your culture uses lore names **TRY TO** separate them from others like this:
+<details>
+<summary>Example</summary>
+
+```
+# Names
+# Order:
+# Arathi lore names (ancient humans)
+# Azerothian lore names
+# Random names
+male_names = {
+	Anduin Thoradin Antonius Kelsing Ignaeus Lordain Meryl
+
+	Barathen Llane Landan Varian Ello Crispin Hogan Farrin Robin Rafe Role Catriona Sirra Medivh Nielas Gavinrad Abercrombie Moroes Attumen Edwin Bazil Klaven Gregor Aldous Bolten Morelan Remington Baurles
+	
+	Acton Adair_Adair Adam_Adam Adrien Aedis_Aedis Alcott Aldwin_Aldwin Allan_Allan Allison_Allison Alyn_Alyn
+	Ander_Ander Ang_Ang Angus_Angus Anson_Anson Argos_Argos Arnold_Arnold Arthur_Arthur Augustus_Augustus
+	Bailey Barks Barnett Baros_Baros Barrett Bazzil_Bazzil Behsten_Behsten Ben_Ben Benjamin
+	Bernard_Bernard Bert Bradney Brand Brandon_Brandon Brennan Brentan Brian_Brian Brodie Bruce
+	Bruno Bryan_Bryan Carrington Carson Casey Chapman Chilton_Chilton Darrel Darrius Declan Dickinson
+	Dwayne Dwenn Dwite Dwyght Earl Edwardson Egerton Elbridge Emmyrson Fitch_Fitch Fitzgerald_Fitzgerald
+	Gaiman_Gaiman Gavin Hesse_Hesse Hyatt Jackson Jagger Jaiden Johan Joseph Kayden Keegan Kenelm Kerwin_Kerwin Kristoff_Kristoff Lauffer_Lauffer
+	Maxim Milton Neal Newall Newbold Newton Nico Osbert Parr Payton Philip Raff Ralph Randy Redfield Redmund Redwald Rell Renato Rhett Ripley Robben Rowan Ruben
+	Ryan Sandon Sean Shayne Simon Spenser Stefan Stuart Sullivan Sydell Taylor_Taylor Thorne Tito Tristen Wade Welborne Whittaker Wilson Winward
+}
+female_names = {
+	Decindra Mereldar
+	
+	Varia Taria Tiffin Althea Keira Dorothea Eliza Vanessa
+	
+	Alexandra_Alexandra Alicia_Alicia Alma_Alma Alison_Alison Akyssa_Alyssa Amber_Amber Anastasia_Anastasia Angela_Angela
+	Aysa_Aysa Ardwyn_Ardwyn Alexa Alize Amanda Ann Ansley Ariana Asha Ayanna Beatrix Bela Bellatrix
+	Bree Brigitte Bethany_Bethany Betty_Betty Camilla Carletta Carolaine Cecil Constance_Constance Celina Celsa Carla_Carla Cesaria
+	Catarina_Catarina Catherine_Catherine Catrina_Catrina Clerice Clover Caledra_Caledra Creada Dagena Deidra Edwina Elaine Elenor
+	Elisa Ellen Ember Eva  Fastrada Felita Finnula Framberta Frolaica Frotlina Genovefa Gilian Gillian Gisela Gwen Halley
+	Hannah Idonea Isobel  Isolde Jaezel Jazel Jillia Jaxon_Jaxon Josphine June Kali Kelsey Kenata Landina Lantsida Eliza Liz
+	Lizbeth Luana Lucille Lucretia Madelgarde Marcia Marcovefa Marjory Martinga Melania Mercy Mierelle Mirelle Morberga Nials Noira Noreen
+	Parella Parker Ramona Rigunth Rose Rothaide Rubia Sarias Severina Sybil Theda Theodelinda Ursyn Velvet Zarise
+}
+```
+</details>
+
+
 # Event Guidelines:
 1. **TRY TO** name [Event Namespaces](https://ck2.paradoxwikis.com/Event_modding#ID_and_namespace) like this: `WC + 3-2 Letters of Abbreviation`. For examples, the namespace of `wc_third_war_events.txt` is `WCTHW`.
 
