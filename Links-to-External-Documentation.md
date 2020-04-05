@@ -10,3 +10,11 @@ Contains balance of wonders, buildable and historical, and their respective upgr
 
 ## [Religious Bonuses and Maluses](https://docs.google.com/spreadsheets/d/1YNwOD1zYTcNOOPqDi7DHihIxXEdc2ICDsFjEgCdV3kI/edit?usp=sharing)
 A list of religious bonuses and maluses.
+
+# General worldbuilding information
+
+## [Pandarian Continent Primer (353-605)](https://docs.google.com/document/d/168svhDo-q-MvwlYZMgZs-BR_4NxzLKLtXETvO-St7s8/edit)
+
+# Lore documents for bookmark references
+
+## [Human Kingdoms Lore Primer - Three Hammers Bookmark](https://docs.google.com/document/d/1wy2K9Nl9R-2oGEmqxUZTaxkhMdrTKNUJNZNbQAOfuEw/edit)
