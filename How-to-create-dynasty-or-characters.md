@@ -22,10 +22,10 @@ That's how it looks:
 1. _**# to Create**_ is a number of generations of characters. If you want the dynasty to exist longer, then increase this value.
 2. _**Culture and Religion**_ names can be found in the folders mentioned in the _**Important folders**_ section.
 3. If you create a ruler dynasty **TRY TO** set the 1th year as _**Start Date**_. Thus, you will make sure this ruler dynasty can be used in all our stardates.
-4. _**Dynasty**_ files can be found in the folders mentioned in the _**Important folders**_ section. Each culture should have a separate file. The number in the file name indicates the first dynasty ID of this culture.
+4. _**Dynasty**_ files can be found in `common\dynasties`. Each culture should have a separate file. The number in the file name indicates the first dynasty ID of this culture.
 If there's no needed dynasty, define a new one in the file of your culture. If there's no file for your culture, you need to create a new one **MAKING SURE YOU WON'T SHARE THE SAME IDS**. We **RECOMMEND TO** reserve 1 000 IDs for every culture: `150000_titan`, `151000_observer`, `152000_storm_giant`, etc.
 5. To find out what **_Start ID_** you need to use, let's open the `Warcraft-Guardians-of-Azeroth\history\characters` folder. Each culture should have a separate file. The number in the file name indicates the first character ID of this culture. If there's no file for your culture, you need to create a new one **MAKING SURE YOU WON'T SHARE THE SAME IDS**. We **RECOMMEND TO** reserve 10 000 IDs for every culture: `430000_nathrezim`, `440000_storm_giant`, `450000_sayaadi`, etc.
-6. _**Male and Female Names**_ can be found in the culture folder mention in the _**Important folders**_ section. Just copy them.
+6. _**Male and Female Names**_ can be found in the culture folder mentioned in common\cultures. Just copy them.
 7. Selecting **_Start ID_**, **TRY TO** leave gaps between dynasties, so there's space for more characters if we need to add more.
 8. **TRY NOT TO** generate dynasties with characters that get born after year 610, so it won't be mandatory to curb them whenever such a necessity arises. The latest generation should optimally be born before 600s.
 
