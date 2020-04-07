@@ -27,6 +27,7 @@ If there's no needed dynasty, define a new one in the file of your culture. If t
 5. To find out what **_Start ID_** you need to use, let's open the `Warcraft-Guardians-of-Azeroth\history\characters` folder. Each culture should have a separate file. The number in the file name indicates the first character ID of this culture. If there's no file for your culture, you need to create a new one **MAKING SURE YOU WON'T SHARE THE SAME IDS**. We **RECOMMEND TO** reserve 10 000 IDs for every culture: `430000_nathrezim`, `440000_storm_giant`, `450000_sayaadi`, etc.
 6. _**Male and Female Names**_ can be found in the culture folder mention in the _**Important folders**_ section. Just copy them.
 7. Selecting **_Start ID_**, **TRY TO** leave gaps between dynasties, so there's space for more characters if we need to add more.
+8. **TRY NOT TO** generate dynasties with characters that get born after year 610, so it won't be necessary to curb them if necessary. The latest generation should optimally be born before 600s.
 
 When generation is done, you need to insert characters in the file mentioned in the 5th guideline above.
 
