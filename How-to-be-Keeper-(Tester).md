@@ -36,14 +36,14 @@ After the changes are clear to you, it's time to switch your current branch to t
 
 Let's open Github Desktop and switch to your branch by selecting one on the list.
 
-Do not forget to **_Fetch_** and **_Pull_** the branch before testing by clicking on the **_Fetch origin_** or **_Pull origin_** button. If after clicking on the **_Fetch origin_** button, you see **_Pull origin_**, it means your branch needs updating. Do it by clicking on this **_Pull origin_** button. It's extremely important to keep your local branch updated, otherwise, you will be working with outdated content. Do **_Fetch_** every time you switch the branch!
-
 <details>
 <summary>Images</summary>
 
 ![](https://i.ibb.co/4Fg2s4v/image.png)
 
 </details>
+
+Do not forget to **_Fetch_** and **_Pull_** the branch before testing by clicking on the **_Fetch origin_** or **_Pull origin_** button. If after clicking on the **_Fetch origin_** button, you see **_Pull origin_**, it means your branch needs updating. Do it by clicking on this **_Pull origin_** button. It's extremely important to keep your local branch updated, otherwise, you will be working with outdated content. Do **_Fetch_** every time you switch the branch!
 
 The preparations are finished. It's time to start the game and run the early version.
 
