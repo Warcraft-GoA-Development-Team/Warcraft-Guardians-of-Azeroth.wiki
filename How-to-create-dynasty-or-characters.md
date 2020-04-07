@@ -20,7 +20,7 @@ That's how it looks:
 
 ## Generation guidelines:
 1. _**# to Create**_ is a number of generations of characters. If you want the dynasty to exist longer, then increase this value.
-2. _**Culture and Religion**_ names can be found in the folders mentioned in the _**Important folders**_ section.
+2. _**Culture and Religion**_ names can be found in the folders mentioned in `common\cultures` and `common\religions`.
 3. If you create a ruler dynasty **TRY TO** set the 1th year as _**Start Date**_. Thus, you will make sure this ruler dynasty can be used in all our stardates.
 4. _**Dynasty**_ files can be found in `common\dynasties`. Each culture should have a separate file. The number in the file name indicates the first dynasty ID of this culture.
 If there's no needed dynasty, define a new one in the file of your culture. If there's no file for your culture, you need to create a new one **MAKING SURE YOU WON'T SHARE THE SAME IDS**. We **RECOMMEND TO** reserve 1 000 IDs for every culture: `150000_titan`, `151000_observer`, `152000_storm_giant`, etc.
