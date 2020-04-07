@@ -83,7 +83,7 @@ female_names = {
 1. Artifact icons (sprites) are declared in `Warcraft-Guardians-of-Azeroth\interface\wc_treasury.gfx`.
 
 # Character Guidelines:
-1. If you plan to add new characters, we **RECOMMEND TO** take a look at [This How To Create Dynasty](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/How-to-create-a-dynasty-characters) guidelines.
+1. If you plan to add new characters, we **RECOMMEND TO** take a look at [This How To Create Dynasty](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/How-to-create-dynasty-or-characters) guidelines.
 2. **TRY NOT TO** make character attributes higher than 25 (35 maximum). Having a higher value than this breaks certain vanilla events and balance.
 
 # Province/Title Guidelines:
