@@ -3,6 +3,8 @@ In this guide, I'll describe how we add portraits. Before you start, to learn ba
 # Preparations
 First, let's install [the Model Viewer](https://wowmodelviewer.net/new/download/), a programm that allows to export WoW models. Open `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits`, create two folders: `<race name>_male` and `<race name>_female`. If your race has only one gender or both look the same create only one folder: `<race name>`. In these folders you're going to store your "assets" and information about your race.
 
+Also, before you start, read [these Portrait Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Guidelines#portrait-guidelines)
+
 # Saving positions in Model Viewer
 Now let's open the Model Viewer and find the model we want. Before you start cutting images, I'll try to explain why we need `position.txt` and `light.txt` located in every folder of `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits`. These files contain model coordoinates and angles for use in the WoW Model Viewer. We have these files so we can place models in the same position many times. **ALWAYS CREATE THESE FILES WHEN YOU ADD PORTRAITS FOR A NEW RACE!** And store these files in the folders you recently created.
 
