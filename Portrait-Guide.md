@@ -8,7 +8,7 @@ Also, before you start, read these guidelines and keep them in mind:
 2. We **RECOMMEND** turning your portrait model -65 degrees (I mean left-right, ignore up-down direction). This is the most common rotation angle we use. The rotation angle can be found in _**View**_ > _**Show model control**_ > _**Position**_.
 3. We **RECOMMEND** use _**800 x 600**_ canvas size. It's can be set in _**View**_ > _**Set Canvas Size**_.
 
-# Saving positions in Model Viewer
+# Setting and saving positions in Model Viewer
 Now let's open the Model Viewer and find the model we want. Before you start cutting images, I'll try to explain why we need `position.txt` and `light.txt` located in every folder of `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits`. These files contain model coordinates and angles for use in the WoW Model Viewer. We have these files so we can place models in the same position many times. **ALWAYS CREATE THESE FILES WHEN YOU ADD PORTRAITS FOR A NEW RACE!** And store these files in the folders you recently created.
 
 First thing, **NEVER ROTATE THE CAMERA!** This will make the coordinates and angles useless. If you did it accidentally, just reload the model by switching to another model and back.
