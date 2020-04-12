@@ -104,8 +104,7 @@ female_names = {
 1. `province_settlement_frame_<Graphical Culture>.dds` and `province_capital_settlement_frame_<Graphical Culture>.dds` are 4 times less saturated than the original image.
 
 # Portrait Guidelines:
-1. **TRY TO** compare the distance between the eyes and their position of your portrait to the vanilla portrait. One vanilla exemplar is located in `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits`, the file is `western_male_base_1.tga`. It's done to make sure your portrait isn't too close/far and positioned right.
-2. We **RECOMMEND** turning your portrait model -65 degrees (I mean left-right, ignore up-down direction). This is the most common rotation angle we use.
+1. We **RECOMMEND** to read [this Portrait Guide](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Portrait-Guide). It's under construction, but it has some important information inside.
 
 # Localization Guidelines:
 1. **TRY TO** add new localization at the end of the file.
