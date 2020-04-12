@@ -1,7 +1,7 @@
 In this guide, I'll describe how we add portraits. Before you start, to learn basic things, read [the Portrait Modding Article](https://ck2.paradoxwikis.com/Portrait_modding). I recommend you to read only the **_Custom ethnicities_** paragraph, but you can read more if you want.
 
 # Preparations
-First, let's install [the Model Viewer](https://wowmodelviewer.net/new/download/), a programm that allows to export WoW models. Open `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits`, create two folders: `<race name>_male` and `<race name>_female`. If your race has only one gender or both look the same create only one folder: `<race name>`. In these folders you're going to store your "assets" and information about your race.
+First, let's install [the Model Viewer](https://wowmodelviewer.net/new/download/), a program that allows exporting WoW models. Open `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits`, create two folders: `<race name>_male` and `<race name>_female`. If your race has only one gender or both look the same create only one folder: `<race name>`. In these folders, you're going to store your "assets" and information about your race.
 
 Also, before you start, read these guidelines and keep them in mind:
 1. **TRY TO** compare the distance between the eyes and their position of your portrait to the vanilla portrait. One vanilla exemplar is located in `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits`, the file is `western_male_base_1.tga`. It's done to make sure your portrait isn't too close/far and positioned right.
@@ -9,14 +9,14 @@ Also, before you start, read these guidelines and keep them in mind:
 3. We **RECOMMEND** use _**800 x 600**_ canvas size. It's can be set in _**View**_ > _**Set Canvas Size**_.
 
 # Saving positions in Model Viewer
-Now let's open the Model Viewer and find the model we want. Before you start cutting images, I'll try to explain why we need `position.txt` and `light.txt` located in every folder of `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits`. These files contain model coordoinates and angles for use in the WoW Model Viewer. We have these files so we can place models in the same position many times. **ALWAYS CREATE THESE FILES WHEN YOU ADD PORTRAITS FOR A NEW RACE!** And store these files in the folders you recently created.
+Now let's open the Model Viewer and find the model we want. Before you start cutting images, I'll try to explain why we need `position.txt` and `light.txt` located in every folder of `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits`. These files contain model coordinates and angles for use in the WoW Model Viewer. We have these files so we can place models in the same position many times. **ALWAYS CREATE THESE FILES WHEN YOU ADD PORTRAITS FOR A NEW RACE!** And store these files in the folders you recently created.
 
-First thing, **NEVER ROTATE THE CAMERA!** This will make the coordoinates and angles useless. If you did it accidentally, just reload the model by switching to another model and back.
+First thing, **NEVER ROTATE THE CAMERA!** This will make the coordinates and angles useless. If you did it accidentally, just reload the model by switching to another model and back.
 
 ## position.txt
 The first three numbers from `position.txt` are model coordinates that can be used in _**View**_ > _**Show model control**_ > _**Position**_, X, Y, Z respectively. The last three numbers are rotation angles, they can be used in the same place, they're rX, rY, rZ respectively.
 
 ## light.txt
-The first three numbers from `light.txt` are light sourse coordoinates that can be used in `View` > `Show light control` > `Position XYZ`, X, Y, Z respectively. **DON'T FORGET TO CHECK OFF _Relative_!** Otherwise, the light sourse won't work. The last number from `light.txt` is a brightness of _**Ambience**_ color. **_Ambience_ COLOR MUST BE COLORLESS!** To set the brightness, click on the color and select the right brightness.
+The first three numbers from `light.txt` are light source coordinates that can be used in _**View**_ > _**Show model control**_ > _**Position XYZ**_, X, Y, Z respectively. **DON'T FORGET TO CHECK OFF _Relative_!** Otherwise, the light source won't work. The last number from `light.txt` is a brightness of _**Ambience**_ color. **_Ambience_ COLOR MUST BE COLORLESS!** To set the brightness, click on the color and select the right brightness.
 
 # WIP
