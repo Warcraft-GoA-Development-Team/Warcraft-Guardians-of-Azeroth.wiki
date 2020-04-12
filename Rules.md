@@ -8,7 +8,7 @@ Hello! Here you will find a list of rules that we follow in order not to break a
 5. If your pull request is currently a work in progress and requires more commits before review/finalization, **ALWAYS** write in "_**WIP**_" at the end of your pull request title. This will have GitHub mark it as a pull request that should not be merged yet.
 
 # Flag/CoA Rules:
-1. Make sure that your flag/CoA emblem **DOES NOT** go beyond and **BARELY** touch these borders (below) thus we're sure the flag/CoA isn't too big or too small.
+1. Make sure that your flag/CoA emblem **DOES NOT** go beyond and **BARELY** touch these borders (see below) thus we're sure the flag/CoA isn't too big or too small.
 Alternatively, these borders can be found in `Warcraft-Guardians-of-Azeroth\.artist_resources\flags\Borders.png`.
 <details>
 <summary>Borders</summary>
