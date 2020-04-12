@@ -7,8 +7,14 @@ Hello! Here you will find a list of rules that we follow in order not to break a
 4. **ALWAYS** describe commits clearly, so that the commit can be used to compile larger logs and patch notes. Visit [These Guidelines](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Commit-Commenting-Guidelines) to get more information.
 5. If your pull request is currently a work in progress and requires more commits before review/finalization, **ALWAYS** write in "_**WIP**_" at the end of your pull request title. This will have GitHub mark it as a pull request that should not be merged yet.
 
-# Flag Rules:
-1. Make sure that your flag/CoA emblem **DOES NOT** go beyond these borders: `Warcraft-Guardians-of-Azeroth\artist_resources\flags`.
+# Flag/CoA Rules:
+1. Make sure that your flag/CoA emblem **DOES NOT** go beyond and barely touch these borders:
+<details>
+<summary>Borders</summary>
+
+![](https://i.ibb.co/R7rHQNt/Borders.png)
+</details>
+Alternatively, these borders can be found in `Warcraft-Guardians-of-Azeroth\.artist_resources\flags\Borders.png`.
 
 # Localization Rules:
 1. **DO NOT** open `.csv` files in any program except [_**OpenOffice Calc**_](https://www.openoffice.org/download/index.html) using [These Settings](https://ck2.paradoxwikis.com/Localisation#OpenOffice_Calc.2FLibreOffice_Calc) or a simple text editor like [_**Notepad++**_](https://notepad-plus-plus.org/downloads/). If you open Russian localization files, use `Cyrillic (Windows-1251)` instead of `Western Europe (Windows-1252/WinLatin 1)`.
