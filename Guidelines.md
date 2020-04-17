@@ -5,6 +5,7 @@ Hello! Here you will find tips or not very strict rules that we follow to make o
 3. **TRY TO** add `wc` at the beginning of non-vanilla files (created for this mod), so we can distinguish which files are related to the mod. Examples: `wc_third_war_events.txt`, `wc_event_modifiers.txt`.
 4. **PLEASE** read [these Console Tricks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Console-Tricks). They will help in testing.
 5. **PLEASE** read [these GitHub Text Tricks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Text-Tricks-on-GitHub). They will help in communicating on GitHub.
+6. If you're a developer, we **RECOMMEND TO** take a look at `Warcraft-Guardians-of-Azeroth\.artist_resources` and `Warcraft-Guardians-of-Azeroth\.coder_resources` folders. For example, in `.artist_resources` you can find layered images of our icons.
 
 # Scripting Guidelines:
 1. We **RECOMMEND TO** use Notepad++ for scripting. In [these Notepad Tricks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/Notepad-Tricks) you will find the download link and some tricks.
