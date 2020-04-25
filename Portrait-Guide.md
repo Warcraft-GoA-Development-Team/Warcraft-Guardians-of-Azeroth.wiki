@@ -1,5 +1,7 @@
 In this guide, I'll describe how we add portraits. Before you start, to learn basic things, read [the Portrait Modding Article](https://ck2.paradoxwikis.com/Portrait_modding). I recommend you to read only the **_Custom ethnicities_** paragraph, but you can read more if you want.
 
+Also, it will be nice to install the [Portrait Builder](https://ck2.paradoxwikis.com/Portrait_Builder) to see your WIP portraits in real-time.
+
 # Preparations
 First, let's install [the Model Viewer](https://wowmodelviewer.net/new/download/), a program that allows exporting WoW models. Open `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits`, create two folders: `<race name>_male` and `<race name>_female`. If your race has only one gender or both look the same create only one folder: `<race name>`. In these folders, you're going to store your "assets" and information about your race.
 
