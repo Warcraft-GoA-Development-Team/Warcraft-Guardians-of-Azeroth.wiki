@@ -7,8 +7,9 @@ First, let's install [the Model Viewer](https://wowmodelviewer.net/new/download/
 
 Also, before you start, read these guidelines and keep them in mind:
 1. **TRY TO** compare the distance between the eyes and their position of your portrait to the vanilla portrait. One vanilla exemplar is located in `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits`, the file is `western_male_base_1.tga`. It's done to make sure your portrait isn't too close/far and positioned right.
-2. We **RECOMMEND** turning your portrait model -65 degrees (I mean left-right, ignore up-down direction). This is the most common rotation angle we use. The rotation angle can be found in _**View**_ > _**Show model control**_ > _**Position**_.
+2. We **RECOMMEND** turning your portrait model _**-65 degrees**_ (I mean left-right, ignore up-down direction). This is the most common rotation angle we use. The rotation angle can be found in _**View**_ > _**Show model control**_ > _**Position**_.
 3. We **RECOMMEND** use _**800 x 600**_ canvas size. It's can be set in _**View**_ > _**Set Canvas Size**_.
+4. We **RECOMMEND** use gray _**Ambience**_ with brightness set to 70. It's can be set in _**View**_ > _**Show light control**_.
 
 # Setting and saving positions in Model Viewer
 Now let's open the Model Viewer and find the model we want. Before you start cutting images, I'll try to explain why we need `position.txt` and `light.txt` located in every folder of `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits`. These files contain model coordinates and angles for use in the WoW Model Viewer. We have these files so we can place models in the same position many times. **ALWAYS CREATE THESE FILES WHEN YOU ADD PORTRAITS FOR A NEW RACE!** And store these files in the folders you recently created.
@@ -18,7 +19,21 @@ First thing, **NEVER ROTATE THE CAMERA!** This will make the coordinates and ang
 ## position.txt
 The first three numbers from `position.txt` are model coordinates that can be used in _**View**_ > _**Show model control**_ > _**Position**_, X, Y, Z respectively. The last three numbers are rotation angles, they can be used in the same place, they're rX, rY, rZ respectively.
 
+<details>
+<summary>Click to expand</summary>
+
+![](https://i.ibb.co/B6zSpwb/image.png)
+
+</details>
+
 ## light.txt
 The first three numbers from `light.txt` are light source coordinates that can be used in _**View**_ > _**Show light control**_ > _**Position XYZ**_, X, Y, Z respectively. **DON'T FORGET TO CHECK OFF _Relative_!** Otherwise, the light source won't work. The last number from `light.txt` is a brightness of _**Ambience**_ color. **_Ambience_ COLOR MUST BE COLORLESS!** To set the brightness, click on the color and select the right brightness.
+
+<details>
+<summary>Click to expand</summary>
+
+![](https://i.ibb.co/CPQ8b6V/image.png)
+
+</details>
 
 # WIP
