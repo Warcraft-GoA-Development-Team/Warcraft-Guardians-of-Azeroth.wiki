@@ -5,9 +5,7 @@ Also, it will be nice to install the [Portrait Builder](https://ck2.paradoxwikis
 # Preparations
 First, let's install [the Model Viewer](https://wowmodelviewer.net/new/download/), a program that allows exporting WoW models. Open `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits`, create two folders: `<race name>_male` and `<race name>_female`. If your race has only one gender or both look the same create only one folder: `<race name>`. In these folders, you're going to store your "assets" and information about your race.
 
-Also, before you start, read these guidelines and keep them in mind:
-1. **TRY TO** compare the distance between the eyes and their position of your portrait to the vanilla portrait. One vanilla exemplar is located in `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits`, the file is `western_male_base_1.tga`. It's done to make sure your portrait isn't too close/far and positioned right.
-2. We **RECOMMEND** use _**800 x 600**_ canvas size. It's can be set in _**View**_ > _**Set Canvas Size**_.
+We **RECOMMEND** use _**800 x 600**_ canvas size. It's can be set in _**View**_ > _**Set Canvas Size**_.
 
 # Setting and saving positions in Model Viewer
 Now let's open the Model Viewer and find the model we want. Before you start cutting images, I'll try to explain why we need `position.txt` and `light.txt` located in every folder of `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits`. These files contain model coordinates and angles for use in the WoW Model Viewer. We have these files so we can place models in the same position many times. **ALWAYS CREATE THESE FILES WHEN YOU ADD PORTRAITS FOR A NEW RACE!** And store these files in the folders you recently created.
@@ -54,3 +52,30 @@ After you get the right angle and lighting, let's get rid of hairs and clothes. 
 </details>
 
 Now, the model is ready for screenshots. Click **_File_** > _**Save Screenshot**_. If you want to cut features, be ready to make a few screenshots. Let's save these screenshots in the folders we created in `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits`.
+
+# Cutting screenshots
+Open in our image editor. I prefer to use [GIMP](https://www.gimp.org/) and recommend you to do the same. Open the first screenshot and drag-and-drop others (if you have any) thus creating new layers.
+<details>
+<summary>Click to expand</summary>
+
+![](https://i.ibb.co/RSWVTr9/image.png)
+
+</details>
+
+It's time to cut, but before doing it, let's mark the are we're cutting. Compare the distance between the eyes and their position of your portrait to the vanilla portrait. One vanilla exemplar is located in `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits`, the file is `western_male_base_1.tga`. It's done to make sure your portrait isn't too close/far and positioned right. Drag and drop the exemplar, change opacity, and resize it a bit to compare to your portraits.
+<details>
+<summary>Click to expand</summary>
+
+![](https://i.ibb.co/qCQ76fK/image.png)
+
+</details>
+
+The size of the exemplar is the area we're going to cut. Let's mark it somehow by creating a giant black square on a new layer we will call `borders`. Now you can save this file in the folders we created in `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits` and delete screenshots from WoW Model Viewer since we have them all in the file.
+<details>
+<summary>Click to expand</summary>
+
+![](https://i.ibb.co/GTZ38nx/image.png)
+
+</details>
+
+Select this area by clicking the `borders` layer, _**Alpha to Selection**_. At the top panel, click _**Image**_ > _**Fit Canvas to Selection**_.
