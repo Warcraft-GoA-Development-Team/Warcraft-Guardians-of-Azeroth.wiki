@@ -52,3 +52,5 @@ After you get the right angle and lighting, let's get rid of hairs and clothes. 
 ![](https://i.ibb.co/rbBKdpF/image.png)
 
 </details>
+
+Now, the model is ready for screenshots. Click **_File_** > _**Save Screenshot**_. If you want to cut features, be ready to make a few screenshots. Let's save these screenshots in the folders we created in `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits`.
