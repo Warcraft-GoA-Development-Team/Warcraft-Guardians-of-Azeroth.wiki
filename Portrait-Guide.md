@@ -31,7 +31,6 @@ The first three numbers from `light.txt` are light source coordinates that can b
 The last number from `light.txt` is a brightness of _**Ambience**_ color. **_Ambience_ COLOR MUST BE COLORLESS!** To set the brightness, click on the color and select the right brightness.
 The light source should be on your left approximately at the level of the model’s head or higher.
 We recommend using gray _**Ambience**_ with brightness set to _**70**_.
-
 <details>
 <summary>Click to expand</summary>
 
