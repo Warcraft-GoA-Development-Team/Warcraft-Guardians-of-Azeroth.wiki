@@ -27,7 +27,9 @@ The first three numbers from `position.txt` are model coordinates that can be us
 </details>
 
 ## light.txt
-The first three numbers from `light.txt` are light source coordinates that can be used in _**View**_ > _**Show light control**_ > _**Position XYZ**_, X, Y, Z respectively. **DON'T FORGET TO CHECK OFF _Relative_!** Otherwise, the light source won't work. The last number from `light.txt` is a brightness of _**Ambience**_ color. **_Ambience_ COLOR MUST BE COLORLESS!** To set the brightness, click on the color and select the right brightness.
+The first three numbers from `light.txt` are light source coordinates that can be used in _**View**_ > _**Show light control**_ > _**Position XYZ**_, X, Y, Z respectively.
+**DON'T FORGET TO CHECK OFF _Relative_!** Otherwise, the light source won't work.
+The last number from `light.txt` is a brightness of _**Ambience**_ color. **_Ambience_ COLOR MUST BE COLORLESS!** To set the brightness, click on the color and select the right brightness.
 
 <details>
 <summary>Click to expand</summary>
