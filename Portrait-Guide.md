@@ -78,4 +78,20 @@ The size of the exemplar is the area we're going to cut. Let's mark it somehow b
 
 </details>
 
-Select this area by clicking the `borders` layer, _**Alpha to Selection**_. At the top panel, click _**Image**_ > _**Fit Canvas to Selection**_.
+Select an area by clicking the `borders` layer, _**Alpha to Selection**_. At the top panel, click _**Image**_ > _**Fit Canvas to Selection**_. Click on all the layers and press _**Layer to Image Size**_. Finally, let's resize it to the right portrait size, _**152x152**_ in _**Image**_ > _**Scale Image**_.
+<details>
+<summary>Click to expand</summary>
+
+![](https://i.ibb.co/F79wfzz/image.png)
+
+</details>
+
+Check _**Snap to Canvas Edges**_ in _**View**_ at the top panel. Pick _**Ellipse Select**_ (hotkey is _**E**_) and select the entire canvas, right-click on the canvas, **Select** > _**Invert**_. Press the key _**Delete**_ to delete everything outside the circle.
+<details>
+<summary>Click to expand</summary>
+
+![](https://i.ibb.co/wQ6bH19/image.png)
+
+</details>
+
+Now we have fine-looking sprites, how to use them explain in [the Portrait Modding Article](https://ck2.paradoxwikis.com/Portrait_modding#Custom_ethnicities) I mentioned above.
