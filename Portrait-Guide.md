@@ -94,6 +94,8 @@ Check _**Snap to Canvas Edges**_ in _**View**_ at the top panel. Pick _**Ellipse
 
 </details>
 
+These images are finished, so you can save them right in the mod files: `Warcraft-Guardians-of-Azeroth\gfx\characters\<your race>_female/male` for the future use in sprites.
+
 # Cutting  hairs and clothes
 Now, when we know how to get basic images, let's do something more impressive. If your race has hairs or you want to put clothes on it, there's an interesting way how to cut them. So, we have our clean model (no hairs, no clothes), now, let's save another screenshot with added hairs and drag-and-drop it.
 <details>
@@ -113,6 +115,15 @@ The only difference between these screenshots is the hair, so we can easily cut 
 </details>
 
 The gray area is what we need to remove to get hairs only. Pick _**Select by Colour Tool**_, check _**Sample merged**_. Make sure you selected the yes-hair layer and press _**Delete**_.
+
+<details>
+<summary>Click to expand</summary>
+
+![](https://i.ibb.co/mHD872J/image.png)
+
+</details>
+
+Repeat the steps we used to save basic images: select the right area, resize it and place it in the mod files. If you have a few hairs, place them in the same file one after another.
 
 # Final words
 
