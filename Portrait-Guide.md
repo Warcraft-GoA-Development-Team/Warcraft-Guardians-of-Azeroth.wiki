@@ -94,4 +94,6 @@ Check _**Snap to Canvas Edges**_ in _**View**_ at the top panel. Pick _**Ellipse
 
 </details>
 
+# Cutting hairs, clothes, facial features
+
 Now we have fine-looking sprites, how to use them explained in [the Portrait Modding Article](https://ck2.paradoxwikis.com/Portrait_modding#Custom_ethnicities) I mentioned above.
