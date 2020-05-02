@@ -126,7 +126,7 @@ The gray area is what we need to remove to get hairs only. Pick _**Select by Col
 
 </details>
 
-Make your hairs black-and-white by clicking _**Colours**_ at the top panel, _**Colourise**_, setting _**Saturation**_ to 0.
+Make your hairs black-and-white by clicking _**Colours**_ at the top panel, _**Colourise**_, setting _**Saturation**_ to _**0**_.
 
 <details>
 <summary>Click to expand</summary>
