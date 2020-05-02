@@ -99,6 +99,7 @@ These images are finished, so you can save them right in the mod files: `Warcraf
 
 # Cutting  hairs and clothes
 The first thing I want to say: **YOU DON'T NEED TO CUT HAIRS OF DIFFERENT COLORS**. We will make them black and white at the end because CK2 allows to paint them any color you want.
+
 When we know how to get basic images, let's do something more impressive. If your race has hairs or you want to put clothes on it, there's an interesting way how to cut them. So, we have our clean model (no hairs, no clothes), now, let's save another screenshot with added hairs and drag-and-drop it.
 <details>
 <summary>Click to expand</summary>
