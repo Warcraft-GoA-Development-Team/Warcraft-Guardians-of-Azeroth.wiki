@@ -24,7 +24,6 @@ We recommend turning your portrait model _**-65 degrees**_ (I mean left-right, i
 </details>
 
 ## light.txt
-
 The first three numbers from `light.txt` are light source coordinates that can be used in _**View**_ > _**Show light control**_ > _**Position XYZ**_, X, Y, Z respectively.
 **DON'T FORGET TO CHECK OFF _Relative_!** Otherwise, the light source won't work.
 The last number from `light.txt` is a brightness of _**Ambience**_ color. **_Ambience_ COLOR MUST BE COLORLESS!** To set the brightness, click on the color and select the right brightness. We recommend using gray Ambience with brightness set to _**70**_.
@@ -44,7 +43,7 @@ The light source should be on your left approximately at the level of the modelâ
 
 </details>
 
-After you get the right angle and lighting, let's get rid of hairs and clothes. Open _**View **_ > _**Show model control**_ and take a look at _**Geosets**_. Find here everything you don't want to see on a clear model: usually, it's hairs, clothes, etc. because they go to another layer.
+After you get the right angle and lighting, let's get rid of hairs and clothes. Open _**View**_ > _**Show model control**_ and take a look at _**Geosets**_. Find here everything you don't want to see on a clear model: usually, it's hairs, clothes, etc. because they go to another layer.
 <details>
 <summary>Click to expand</summary>
 
