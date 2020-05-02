@@ -126,7 +126,16 @@ The gray area is what we need to remove to get hairs only. Pick _**Select by Col
 
 </details>
 
-Repeat the steps we used to save basic images: select the right area, resize it and place it in the mod files. If you have a few hairs, place them in the same file one after another.
+Make your hairs black-and-white by clicking _**Colours**_ at the top panel, _**Colourise**_, setting _**Saturation**_ to 0.
+
+<details>
+<summary>Click to expand</summary>
+
+![](https://i.ibb.co/xmf7YCR/image.png)
+
+</details>
+
+Repeat the steps we used to save basic images: select the right area, resize it, and place it in the mod files. If you have a few hairs, place them in the same file one after another.
 
 # Final words
 
