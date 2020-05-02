@@ -15,6 +15,7 @@ First thing, **NEVER ROTATE THE CAMERA!** This will make the coordinates and ang
 ## position.txt
 The first three numbers from `position.txt` are model coordinates that can be used in _**View**_ > _**Show model control**_ > _**Position**_, X, Y, Z respectively. The last three numbers are rotation angles, they can be used in the same place, they're rX, rY, rZ respectively.
 We recommend turning your portrait model _**-65 degrees**_ (I mean left-right, ignore up-down direction). This is the most common rotation angle we use.
+Your camera should be at the eye level of the model.
 
 <details>
 <summary>Click to expand</summary>
