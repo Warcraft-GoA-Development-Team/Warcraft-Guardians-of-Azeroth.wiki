@@ -76,7 +76,6 @@ female_names = {
 ```
 </details>
 
-
 # Event Guidelines:
 1. **TRY TO** name [Event Namespaces](https://ck2.paradoxwikis.com/Event_modding#ID_and_namespace) like this: `WC + 3-2 Letters of Abbreviation`. For examples, the namespace of `wc_third_war_events.txt` is `WCTHW`.
 
@@ -89,17 +88,152 @@ female_names = {
 
 # Province/Title Guidelines:
 1. **TRY NOT TO** change province attributes without changing `Warcraft-Guardians-of-Azeroth\map\provinceDef.xls`. This is because the next map generation will clear all of your changes. For more information, [Visit this Utility Guide]( https://forum.paradoxplaza.com/forum/index.php?threads/tutorial-tool-how-to-fill-a-custom-map.697082/). **DO NOT** open this `provinceDef.xls` in any program except _**Microsoft Excel 2010 or 2013 or 2016**_.
-2. We **RECOMMEND TO** these amounts of holding slots and built holdings:
+2. Using [this Utility]( https://forum.paradoxplaza.com/forum/index.php?threads/tutorial-tool-how-to-fill-a-custom-map.697082/), _**MAKE SURE**_ your settings in `<folder where you installed utility>/config.properties` look like this except for `moddirectory` and `intalldir` lines.
+<details>
+<summary>Click to expand</summary>
+
+```
+landedTitlesName=01_landed_titles.txt
+writeTitleHistory=true
+writeTechnologyHistory=true
+PLACEHOLDER_FLAG_CHECKSUMS=730032328,2982430784,2136429345,686042394,1250550140,4068395823,1226274226
+PLACEHOLDER_FLAG=default_flag.tga
+LOCALISATION_PREFIX=00_
+
+templateTop = # {name}\n\
+\n\
+# County Title\n\
+title = {name}\n\
+\n\
+# Settlements\n\
+max_settlements = {maxSettlements}\n
+
+templateBottom = \n\
+# Misc\n\
+culture = {culture}\n\
+religion = {religion}\n\
+{terrain}
+
+header = ###### AUTO GENERATED CONTENT (c) CKTools v19 ######\n\n
+
+empireTemplate = \
+e_{name} = {\n\
+\tcolor={ {red} {green} {blue} }\n\
+\tcolor2={ 255 255 20 }\n\
+\t\n\
+\tcapital = {capitalId} # {capital}\n\
+\tculture = {culture}\n\
+\t\n
+
+kingdomTemplate = \
+k_{name} = {\n\
+\tcolor={ {red} {green} {blue} }\n\
+\tcolor2={ 255 255 255 }\n\
+\t\n\
+\tcapital = {capitalId} # {capital}\n\
+\tculture = {culture}\n\
+{languages}\
+\t\n
+
+duchyTemplate = \
+d_{name} = {\n\
+\tcolor={ {red} {green} {blue} }\n\
+\tcolor2={ 255 255 255 }\n\
+\t\n\
+\tcapital = {capitalId} # {capital}\n\
+\tculture = {culture}\n\
+{languages}\
+\t\n
+
+countyTemplate = \
+c_{name} = { # {countyId}\n\
+\tcolor={ {red} {green} {blue} }\n\
+\tcolor2={ 255 255 255 }\n\
+{languages}\
+\t\n
+
+baronyTemplate = \
+b_{name} = {\n\
+\tused_for_dynasty_names = no\n\
+\n
+
+titlePreamble_B = \
+# {topLiege}\n\
+1.1.1={\n\
+\tlaw = agnatic_succession\n\
+\tlaw = succ_gavelkind\n\
+}\n
+titlePreamble_C = \
+# {topLiege}\n
+titlePreamble_T = \
+# {topLiege}\n
+
+titleLiegeDefinition = \
+800.1.1={\n\
+\tliege={liege}\n\
+}\n
+
+defaultMap_Center = \
+definitions = "definition.csv"\n\
+provinces = "provinces.bmp"\n\
+positions = "positions.txt"\n\
+terrain = "terrain.bmp"\n\
+rivers = "rivers.bmp"\n\
+terrain_definition = "terrain.txt"\n\
+heightmap = "topology.bmp"\n\
+tree_definition = "trees.bmp"\n\
+continent = "continent.txt"\n\
+adjacencies = "adjacencies.csv"\n\
+climate = "climate.txt"\n\
+region = "island_region.txt"\n\
+geographical_region = "geographical_region.txt"\n\
+static = "statics"\n\
+seasons = "seasons.txt"\n\
+externals = {\n\
+}
+
+defaultMap_Trees = \
+# Define which indices in trees.bmp palette which should count as trees for automatic terrain assignment\n\
+tree = { 3 4 7 10 }\n
+
+# first bookmark date
+#tech1.year=1200
+#tech1.military=0.5
+#tech1.economy=1.0
+#tech1.culture=1.0
+
+# last date
+#tech2.year=1600
+#tech2.military=5.0
+#tech2.economy=5.0
+#tech2.culture=5.0
+
+# first bookmark date
+tech1.year=200
+tech1.military=1.5
+tech1.economy=1.5
+tech1.culture=1.5
+
+# last date
+tech2.year=800
+tech2.military=4.5
+tech2.economy=4.5
+tech2.culture=4.5
+```
+
+</details>
+
+3. We **RECOMMEND TO** these amounts of holding slots and built holdings:
 - 3 built holdings, 4 slots by default.
 - +1 built holding and slot if the province has a known small city, village, castle, etc.
 - +2 built holdings and slots if the province has known a known big city, castle, etc.
 - +3 built holdings and slots if the province has known a known major city, castle, etc.
 - -1 built holding and slot if the province is a wasteland.
-3. We **RECOMMEND TO** name provinces/titles short. Avoid 2-words titles and use of "of" in your names.
-4. **TRY NOT TO** change titles in `01_landed_titles.txt`. It's an auto-generated file. Instead of it, use overwrite files. The file names should start with `z_`. To overwrite the title, you must use the exact same name (`k_gilneas`, `e_kaldorei`, etc.).
-5. **TRY NOT TO** make duchies too big. A normal duchy should have a maximum of 4 de-jure counties.
-6. When you add new provinces/duchies, **DO NOT FORGET** to update `geographical_region.txt` and `island_region.txt`. Every province must have the assigned region in `geographical_region.txt` and the assigned island/continent (except the Eastern Kingdoms' provinces).
-7. When you add new provinces, **DO NOT FORGET** to change the map object positions using [The Nudge](https://ck2.paradoxwikis.com/Positions.txt#Nudge).
+4. We **RECOMMEND TO** name provinces/titles short. Avoid 2-words titles and use of "of" in your names.
+5. **TRY NOT TO** change titles in `01_landed_titles.txt`. It's an auto-generated file. Instead of it, use overwrite files. The file names should start with `z_`. To overwrite the title, you must use the exact same name (`k_gilneas`, `e_kaldorei`, etc.).
+6. **TRY NOT TO** make duchies too big. A normal duchy should have a maximum of 4 de-jure counties.
+7. When you add new provinces/duchies, **DO NOT FORGET** to update `geographical_region.txt` and `island_region.txt`. Every province must have the assigned region in `geographical_region.txt` and the assigned island/continent (except the Eastern Kingdoms' provinces).
+8. When you add new provinces, **DO NOT FORGET** to change the map object positions using [The Nudge](https://ck2.paradoxwikis.com/Positions.txt#Nudge).
 
 # Icon Guidelines:
 1. `province_settlement_frame_<Graphical Culture>.dds` and `province_capital_settlement_frame_<Graphical Culture>.dds` are 4 times less saturated than the original image.
