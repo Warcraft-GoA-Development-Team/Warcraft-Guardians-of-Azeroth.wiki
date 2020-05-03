@@ -122,6 +122,7 @@ The gray area is what we need to remove to get hairs only. Pick _**Select by Col
 <details>
 <summary>Click to expand</summary>
 
+![](https://i.ibb.co/gFkWR3K/image.png)
 ![](https://i.ibb.co/mHD872J/image.png)
 
 </details>
