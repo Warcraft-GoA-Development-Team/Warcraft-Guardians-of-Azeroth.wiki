@@ -136,7 +136,7 @@ Make your hairs black-and-white by clicking _**Colours**_ at the top panel, _**C
 
 </details>
 
-Repeat the steps we used to save basic images: select the right area, resize it, and place it in the mod files. If you have a few hairs, place them in the same file one after another.
+Repeat the steps we used to save basic images: select the right area, resize it, and place it in the mod files. If you have a few hairs (clothes), place them in the same file one after another.
 
 # Final words
 
