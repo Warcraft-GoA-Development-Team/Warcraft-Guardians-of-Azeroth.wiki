@@ -138,7 +138,7 @@ Make your hairs black-and-white by clicking _**Colours**_ at the top panel, _**C
 
 Repeat the steps we used to save basic images: select the right area, resize it, and place it in the mod files. If you have a few hairs (clothes), place them in the same file one after another.
 
-The written above (except making hairs black-and-white) works fine with the clothes and headgears. Just a few tips:
+The written above (except making black-and-white) works fine with the clothes and headgears. Just a few tips:
 - Unlike the hairs, the clothes and headgears are limited to 12 frames in the file in this order: 
   - Royal clothes 1 (for emperors)
   - Royal clothes 2 (for kings)
