@@ -117,7 +117,7 @@ The only difference between these screenshots is the hair, so we can easily cut 
 
 </details>
 
-The gray area is what we need to remove to get hairs only. Pick _**Select by Colour Tool**_, check _**Sample merged**_. Make sure you selected the yes-hair layer and press _**Delete**_.
+The gray area is what we need to remove to get hairs only. Pick _**Select by Colour Tool**_, check _**Sample merged**_, set _**Threshold**_ to _**0**_. Make sure you selected the yes-hair layer and press _**Delete**_.
 
 <details>
 <summary>Click to expand</summary>
