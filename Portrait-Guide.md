@@ -71,7 +71,7 @@ It's time to cut, but before doing it, let's mark the are we're cutting. Compare
 
 </details>
 
-The size of the exemplar is the area we're going to cut. Let's mark it somehow by creating a giant black square on a new layer we will call `borders`. Now you can save this file in the folders we created in `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits` and delete screenshots from WoW Model Viewer since we have them all in the file.
+The size of the exemplar is the area we're going to cut in all your screenshots (no matter what: hairs, faces, clothes). Let's mark it somehow by creating a giant black square on a new layer we will call `borders`. Now you can save this file in the folders we created in `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits` and delete screenshots from WoW Model Viewer since we have them all in the file.
 <details>
 <summary>Click to expand</summary>
 
