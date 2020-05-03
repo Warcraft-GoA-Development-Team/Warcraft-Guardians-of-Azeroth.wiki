@@ -138,6 +138,21 @@ Make your hairs black-and-white by clicking _**Colours**_ at the top panel, _**C
 
 Repeat the steps we used to save basic images: select the right area, resize it, and place it in the mod files. If you have a few hairs (clothes), place them in the same file one after another.
 
+The written above (except making hairs black-and-white) works fine with the clothes and headgears. Just a few tips:
+- Unlike the hairs, the clothes and headgears are limited to 12 frames in the file in this order: 
+  - Royal clothes 1 (for emperors)
+  - Royal clothes 2 (for kings)
+  - Royal clothes 3 (for kings)
+  - Noble clothes 1 (for kings)
+  - Noble clothes 2 (for dukes, counts)
+  - Noble clothes 3 (for dukes, counts)
+  - Modest clothes 1 (for courtiers)
+  - Modest clothes 2 (for courtiers)
+  - Modest clothes 3 (for courtiers)
+  - Shady clothes (for spymasters)
+  - Martial clothes (for marshalls, commanders)
+  - Prison clothes (for prisoners, usually we just keep them naked :3)
+
 # Final words
 
 Now we have fine-looking sprites, how to use them explained in [the Portrait Modding Article](https://ck2.paradoxwikis.com/Portrait_modding#Custom_ethnicities) I mentioned above.
