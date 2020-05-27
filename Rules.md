@@ -26,3 +26,5 @@ Alternatively, these borders can be found in `Warcraft-Guardians-of-Azeroth\.art
 ![](https://i.ibb.co/4S1PWXT/image.png)
 
 </details>
+
+3. **DO NOT** click _**Commit suggestion**_ button on GitHub if the change is suggested in localization files (when someones leave a review with suggestions). GitHub doesn't support ANSI encoding thus clicking this button will break the entire localization file. If you want to apply that suggestion, just copy it from GitHub and paste in files manually.
