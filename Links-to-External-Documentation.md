@@ -11,6 +11,10 @@ Contains balance of wonders, buildable and historical, and their respective upgr
 ## [Religious Bonuses and Maluses](https://docs.google.com/spreadsheets/d/1YNwOD1zYTcNOOPqDi7DHihIxXEdc2ICDsFjEgCdV3kI/edit?usp=sharing)
 A list of religious bonuses and maluses.
 
+# Portrait information
+## [Race Portraits](https://docs.google.com/spreadsheets/d/1DHJKpOixvPAOrPX_KMjIpXkwCLY5DryjM2ToYDReXMk/edit?usp=sharing)
+A list of character portraits used in the mod.
+
 # General worldbuilding information
 
 ## [Pandarian Continent Primer (353-605)](https://docs.google.com/document/d/168svhDo-q-MvwlYZMgZs-BR_4NxzLKLtXETvO-St7s8/edit)
