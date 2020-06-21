@@ -4,6 +4,14 @@ Also, it will be nice to install the [Portrait Builder](https://ck2.paradoxwikis
 
 # Documentation
 Before claiming a portrait, please check the following document if it's not already done or work in progress [here](https://docs.google.com/spreadsheets/d/1DHJKpOixvPAOrPX_KMjIpXkwCLY5DryjM2ToYDReXMk/edit?usp=sharing).
+- Yes means that the particular type of portrait or gear is done.
+- No means that the particular type of portrait or gear is available for claiming.
+- Eyecolor means that a particular variation uses a regular portrait with a special eyecolor. Whether a special skin is required is up to discussion.
+- Static PH means that there's a placeholder version of a portrait implemented, but lacks additional features like hair/facial hair/armor. These should be generally prioritized for rework.
+- Static only means that there's a limited or no possibility for implementing any further customization of a particular portrait (generally for races that are mere NPCs in World of Warcraft).
+- Uses X means that the portrait currently shares the same portrait/clothing set as another subrace in the same racial group. It might require slight rework to make them distinct from another subrace.
+- WIP means that there's a person already working on a rework of a portrait.
+- NYI means that there's might be a need for a particular type of portrait to be implemented in the future, but it requires prior work code-wise.
 
 # Preparations
 First, let's install [the Model Viewer](https://wowmodelviewer.net/new/download/), a program that allows exporting WoW models. Open `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits`, create two folders: `<race name>_male` and `<race name>_female`. If your race has only one gender or both look the same create only one folder: `<race name>`. In these folders, you're going to store your "assets" and information about your race.
