@@ -7,11 +7,12 @@ Before claiming a portrait, please check the following document if it's not alre
 - _**Yes**_ means that the particular type of portrait or gear is done.
 - _**No**_ means that the particular type of portrait or gear is available for claiming.
 - _**Eyecolor**_ means that a particular variation uses a regular portrait with a special eyecolor. Whether a special skin is required is up to discussion.
-- _**Static PH**_ means that there's a placeholder version of a portrait implemented, but lacks additional features like hair/facial hair/armor. These should be generally prioritized for rework.
+- _**Static PH**_ means that there's a placeholder version of a portrait implemented, but lacks additional features like hair/facial hair/armor. **These should be generally prioritized for rework**.
 - _**Static only**_ means that there's a limited or no possibility for implementing any further customization of a particular portrait (generally for races that are mere NPCs in World of Warcraft).
 - _**Uses X**_ means that the portrait currently shares the same portrait/clothing set as another subrace in the same racial group. It might require slight rework to make them distinct from another subrace.
 - _**WIP**_ means that there's a person already working on a rework of a portrait.
 - _**NYI**_ means that there's might be a need for a particular type of portrait to be implemented in the future, but it requires prior work code-wise.
+- _**High Priority**_ means that there's an immediate need for any type of portrait for a certain race, meaning that a _Static PH_ type of portrait can be made to fill the gap until a fully functional portrait can be made (if possible).
 
 # Preparations
 First, let's install [the Model Viewer](https://wowmodelviewer.net/new/download/), a program that allows exporting WoW models. Open `Warcraft-Guardians-of-Azeroth\.artist_resources\portraits`, create two folders: `<race name>_male` and `<race name>_female`. If your race has only one gender or both look the same create only one folder: `<race name>`. In these folders, you're going to store your "assets" and information about your race.
