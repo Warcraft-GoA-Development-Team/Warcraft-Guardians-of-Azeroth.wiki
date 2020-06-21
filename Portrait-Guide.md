@@ -9,6 +9,7 @@ Before claiming a portrait, please check the following document if it's not alre
 - _**Eyecolor**_ means that a particular variation uses a regular portrait with a special eyecolor. Whether a special skin is required is up to discussion.
 - _**Static PH**_ means that there's a placeholder version of a portrait implemented, but lacks additional features like hair/facial hair/armor. **These should be generally prioritized for rework**.
 - _**Static only**_ means that there's a limited or no possibility for implementing any further customization of a particular portrait (generally for races that are mere NPC/mob races in World of Warcraft).
+- _**Regular**_ means that a certain subtype of a portrait/gear is _also_ a regular one, this designation is limited to races that always spawn with a specific being trait.
 - _**Uses X**_ means that the portrait currently shares the same portrait/clothing set as another subrace in the same racial group. It might require slight rework to make them distinct from another subrace.
 - _**WIP**_ means that there's a person already working on a rework of a portrait.
 - _**NYI**_ means that there's might be a need for a particular type of portrait to be implemented in the future, but it requires prior work code-wise as well.
