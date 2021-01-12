@@ -162,7 +162,7 @@ The written above (except making black-and-white) works fine with the clothes an
   - Modest clothes 1 (for courtiers)
   - Modest clothes 2 (for courtiers)
   - Modest clothes 3 (for courtiers)
-  - Shady clothes (for spymasters)
+  - Shady clothes (for spymasters and mages)
   - Martial clothes (for marshalls, commanders)
   - Prison clothes (for prisoners, usually we just keep them naked :3)
 
