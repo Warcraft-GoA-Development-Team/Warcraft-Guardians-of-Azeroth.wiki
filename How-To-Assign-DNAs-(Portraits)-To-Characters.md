@@ -25,3 +25,4 @@ On this page, we will explain how to copy DNAs from the Ruler Designer and move 
 
 9) `<Character_name_here>_dna` is the name of your DNA data, we will use it soon. Open `mod\Warcraft-Guardians-of-Azeroth-2\history\characters`. That's where all the characters are listed. Search for your character name in these files either using Windows search or [Total Commander](https://www.ghisler.com/download.htm).
 10) Find the block of your character and put `dna = <Character_name_here>_dna` inside.
+11) Done! Open the game to see if the character looks right.
