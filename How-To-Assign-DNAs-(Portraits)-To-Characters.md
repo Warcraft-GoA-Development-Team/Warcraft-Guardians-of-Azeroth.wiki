@@ -7,7 +7,7 @@ On this page, we will explain how to copy DNAs from the Ruler Designer and move 
 4) Paste your DNA there. You will see something like this:
 ![](https://i.ibb.co/xf30hkW/image.png)
 
-5) Copy the `genes` enclosed block. If you use Notepad++, it will highlight where this block opens and closes once you click near a brace like on the screenshot above.
+5) Copy the `genes` enclosed block. If you use Notepad++, it will highlight where this block opens and closes once you click near a brace like on the screenshot above. **YOU MUST COPY THE ENTIRE BLOCK, FROM THE `genes` TO THE CLOSING BRACE.**
 6) Open `Crusader Kings III\mod\Warcraft-Guardians-of-Azeroth-2\common\dna_data\wc_dna.txt` with any text editor.
 7) Create a new enclosed block there and copy the `genes` block inside the `portrait_info` block. Here is its basic template:
 ```
