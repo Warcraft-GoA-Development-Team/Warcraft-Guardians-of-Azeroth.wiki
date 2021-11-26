@@ -2,8 +2,8 @@ If you're a new developer, read step by step to the _**Guidelines**_ section. We
 
 # What we need from developers?
 - Be active in the dev chats so we can give feedback and help you!
-- [Pick Tasks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-be-Developer-(For-CK3)#picking-tasks) so we're always busy and progressing!
-- [Create Tasks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth-2/wiki/How-to-be-Developer-(For-CK3)#picking-tasks) for yourself and others. If you have a vision of the mod, it's very welcome!
+- [Pick Tasks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/How-to-be-Tinker-(Developer)#picking-tasks) so we're always busy and progressing!
+- [Create Tasks](https://github.com/Warcraft-GoA-Development-Team/Warcraft-Guardians-of-Azeroth/wiki/How-to-be-Tinker-(Developer)#picking-tasks) for yourself and others. If you have a vision of the mod, it's very welcome!
 
 # GitHub
 First, to understand how GitHub works, I would recommend reading [This](https://guides.github.com/introduction/flow/).
